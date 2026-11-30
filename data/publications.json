@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-23 18:03 UTC",
+  "generated": "2026-11-30 19:08 UTC",
   "source": "OpenAlex (https://openalex.org)",
-  "total": 158,
+  "total": 159,
   "years": [
     {
       "year": 2026,
-      "count": 12,
+      "count": 13,
       "items": [
         {
           "id": "https://openalex.org/W7235598457",
@@ -13,7 +13,7 @@
           "title": "Leaning Over to Reach Far-Away Objects",
           "year": 2026,
           "date": "2026-11-14",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2611.19100",
           "pdfs": [
             "https://arxiv.org/pdf/2611.19100"
@@ -30,7 +30,7 @@
           "title": "Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations",
           "year": 2026,
           "date": "2026-11-14",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2611.19196",
           "pdfs": [
             "https://arxiv.org/pdf/2611.19196"
@@ -46,7 +46,7 @@
           "title": "Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority",
           "year": 2026,
           "date": "2026-11-11",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2611.15928",
           "pdfs": [
             "https://arxiv.org/pdf/2611.15928"
@@ -81,7 +81,7 @@
           "title": "Move, don't think: sample-efficient collision avoidance with lossy proximity sensors",
           "year": 2026,
           "date": "2026-10-22",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2610.31891",
           "pdfs": [
             "https://arxiv.org/pdf/2610.31891"
@@ -101,7 +101,7 @@
           "title": "GOLEM: Modular Humanoid Autonomy Towards Electric Vehicle Battery Disassembly",
           "year": 2026,
           "date": "2026-08-21",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2608.21550",
           "pdfs": [
             "https://arxiv.org/pdf/2608.21550"
@@ -149,7 +149,7 @@
           "title": "Egocentric Tactile and Proximity Sensors as Observation Priors for Humanoid Collision Avoidance",
           "year": 2026,
           "date": "2026-04-28",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2604.25554",
           "pdfs": [
             "https://arxiv.org/pdf/2604.25554"
@@ -169,7 +169,7 @@
           "title": "Liquid Networks with Mixture Density Heads for Efficient Imitation Learning",
           "year": 2026,
           "date": "2026-03-28",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2603.27058",
           "pdfs": [
             "https://arxiv.org/pdf/2603.27058"
@@ -184,7 +184,7 @@
           "title": "Robotic Agentic Platform for Intelligent Electric Vehicle Disassembly",
           "year": 2026,
           "date": "2026-03-19",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2603.18520",
           "pdfs": [
             "https://arxiv.org/pdf/2603.18520"
@@ -203,7 +203,7 @@
           "title": "Cutting the Cord: System Architecture for Low-Cost, GPU-Accelerated Bimanual Mobile Manipulation",
           "year": 2026,
           "date": "2026-03-10",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2603.09051",
           "pdfs": [
             "https://arxiv.org/pdf/2603.09051"
@@ -220,12 +220,32 @@
           ]
         },
         {
+          "id": "https://openalex.org/W7134986512",
+          "doi": "https://doi.org/10.48550/arxiv.2603.08961",
+          "title": "FAME: Force-Adaptive RL for Expanding the Manipulation Envelope of a Full-Scale Humanoid",
+          "year": 2026,
+          "date": "2026-03-09",
+          "venue": "arXiv",
+          "pdf": "https://arxiv.org/pdf/2603.08961",
+          "pdfs": [
+            "https://arxiv.org/pdf/2603.08961"
+          ],
+          "authors": [
+            "Niraj Pudasaini",
+            "Yutong Zhang",
+            "Jensen Lavering",
+            "Max Conway",
+            "Alessandro Roncone",
+            "Nikolaus Correll"
+          ]
+        },
+        {
           "id": "https://openalex.org/W7134925179",
           "doi": "https://doi.org/10.48550/arxiv.2603.08988",
           "title": "Characterization, Analytical Planning, and Hybrid Force Control for the Inspire RH56DFX Hand",
           "year": 2026,
           "date": "2026-03-09",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2603.08988",
           "pdfs": [
             "https://arxiv.org/pdf/2603.08988"
@@ -248,7 +268,7 @@
           "title": "On the Dual-Use Dilemma in Physical Reasoning and Force",
           "year": 2025,
           "date": "2025-05-24",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2505.18792",
           "pdfs": [
             "https://arxiv.org/pdf/2505.18792"
@@ -265,14 +285,14 @@
           "title": "Unfettered Forceful Skill Acquisition with Physical Reasoning and Coordinate Frame Labeling",
           "year": 2025,
           "date": "2025-05-14",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2505.09731",
           "pdfs": [
             "https://arxiv.org/pdf/2505.09731"
           ],
           "authors": [
             "William Xie",
-            "Conway, Max",
+            "Max Conway",
             "Yutong Zhang",
             "Nikolaus Correll"
           ]
@@ -283,7 +303,7 @@
           "title": "Towards Forceful Robotic Foundation Models: a Literature Survey",
           "year": 2025,
           "date": "2025-04-16",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2504.11827",
           "pdfs": [
             "https://arxiv.org/pdf/2504.11827"
@@ -300,8 +320,9 @@
           "year": 2025,
           "date": "2025-01-12",
           "venue": "Conference on Robot Learning",
-          "pdf": "https://arxiv.org/pdf/2403.07832",
+          "pdf": "https://raw.githubusercontent.com/mlresearch/v270/main/assets/xie25a/xie25a.pdf",
           "pdfs": [
+            "https://raw.githubusercontent.com/mlresearch/v270/main/assets/xie25a/xie25a.pdf",
             "https://arxiv.org/pdf/2403.07832"
           ],
           "authors": [
@@ -323,7 +344,7 @@
           "title": "A Machine Learning Approach to Contact Localization in Variable Density Three-Dimensional Tactile Artificial Skin",
           "year": 2024,
           "date": "2024-12-01",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2412.00689",
           "pdfs": [
             "https://arxiv.org/pdf/2412.00689"
@@ -345,7 +366,7 @@
           "title": "Just Add Force for Contact-Rich Robot Policies",
           "year": 2024,
           "date": "2024-10-17",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2410.13124",
           "pdfs": [
             "https://arxiv.org/pdf/2410.13124"
@@ -362,7 +383,7 @@
           "title": "A versatile robotic hand with 3D perception, force sensing for autonomous manipulation",
           "year": 2024,
           "date": "2024-02-08",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2402.06018",
           "pdfs": [
             "https://arxiv.org/pdf/2402.06018"
@@ -380,7 +401,7 @@
           "title": "Software Engineering for Robotics: Future Research Directions; Report from the 2023 Workshop on Software Engineering for Robotics",
           "year": 2024,
           "date": "2024-01-22",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/2401.12317",
           "pdfs": [
             "https://arxiv.org/pdf/2401.12317"
@@ -715,8 +736,7 @@
           "venue": "Advanced Robotics",
           "pdf": "https://arxiv.org/pdf/1911.05884",
           "pdfs": [
-            "https://arxiv.org/pdf/1911.05884",
-            "http://arxiv.org/pdf/1911.05884"
+            "https://arxiv.org/pdf/1911.05884"
           ],
           "authors": [
             "Felix von Drigalski",
@@ -727,22 +747,6 @@
             "Weiwei Wan",
             "Tokuo Tsuji",
             "Tetsuyou Watanabe"
-          ]
-        },
-        {
-          "id": "https://openalex.org/W2766874801",
-          "doi": "https://doi.org/10.1007/978-3-030-28619-4_6",
-          "title": "Materials That Make Robots Smart",
-          "year": 2019,
-          "date": "2019-11-28",
-          "venue": "Springer proceedings in advanced robotics",
-          "pdf": "https://arxiv.org/pdf/1711.00537",
-          "pdfs": [
-            "https://arxiv.org/pdf/1711.00537"
-          ],
-          "authors": [
-            "Nikolaus Correll",
-            "Christoffer Heckman"
           ]
         },
         {
@@ -767,8 +771,10 @@
           "year": 2019,
           "date": "2019-07-07",
           "venue": "ThinkTech (Texas Tech University)",
-          "pdf": null,
-          "pdfs": [],
+          "pdf": "https://ttu-ir.tdl.org/bitstreams/63dce9f5-fda0-4b51-b10d-dbf9c97d80f4/download",
+          "pdfs": [
+            "https://ttu-ir.tdl.org/bitstreams/63dce9f5-fda0-4b51-b10d-dbf9c97d80f4/download"
+          ],
           "authors": [
             "Heather Hava",
             "Larissa Zhou",
@@ -780,6 +786,21 @@
             "Hayley Kinlaw",
             "Kyri Baker",
             "Andy Kaufman",
+            "Nikolaus Correll"
+          ]
+        },
+        {
+          "id": "https://openalex.org/W2963705825",
+          "doi": "https://doi.org/10.1177/0278364919856099",
+          "title": "Materials that make robots smart",
+          "year": 2019,
+          "date": "2019-06-13",
+          "venue": "The International Journal of Robotics Research",
+          "pdf": null,
+          "pdfs": [],
+          "authors": [
+            "Dana Hughes",
+            "Christoffer Heckman",
             "Nikolaus Correll"
           ]
         },
@@ -808,7 +829,7 @@
           "title": "Robotic Materials",
           "year": 2019,
           "date": "2019-03-25",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/1903.10480",
           "pdfs": [
             "https://arxiv.org/pdf/1903.10480"
@@ -895,7 +916,7 @@
           "title": "From Natural to Artificial Camouflage: Components and Systems",
           "year": 2018,
           "date": "2018-09-11",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/1809.04171",
           "pdfs": [
             "https://arxiv.org/pdf/1809.04171"
@@ -982,6 +1003,21 @@
           ]
         },
         {
+          "id": "https://openalex.org/W2759401673",
+          "doi": "https://doi.org/10.1007/978-3-319-73008-0_25",
+          "title": "Distributed Camouflage for Swarm Robotics and Smart Materials",
+          "year": 2018,
+          "date": "2018-03-14",
+          "venue": "Springer proceedings in advanced robotics",
+          "pdf": null,
+          "pdfs": [],
+          "authors": [
+            "Yang Li",
+            "John Klingner",
+            "Nikolaus Correll"
+          ]
+        },
+        {
           "id": "https://openalex.org/W2787893308",
           "doi": "https://doi.org/10.1007/s10514-018-9714-9",
           "title": "Dynamic teams of robots as ad hoc distributed computers: reducing the complexity of multi-robot motion planning via subspace selection",
@@ -996,21 +1032,6 @@
           ]
         },
         {
-          "id": "https://openalex.org/W2886057219",
-          "doi": "https://doi.org/10.1007/s10514-018-9717-6",
-          "title": "Distributed camouflage for swarm robotics and smart materials",
-          "year": 2018,
-          "date": "2018-02-21",
-          "venue": "Autonomous Robots",
-          "pdf": null,
-          "pdfs": [],
-          "authors": [
-            "Yang Li",
-            "John Klingner",
-            "Nikolaus Correll"
-          ]
-        },
-        {
           "id": "https://openalex.org/W2789884309",
           "doi": "https://doi.org/10.1109/lra.2018.2799743",
           "title": "A Robotic Skin for Collision Avoidance and Affective Touch Recognition",
@@ -1021,7 +1042,7 @@
           "pdfs": [],
           "authors": [
             "Dana Hughes",
-            "JOHN LAMMIE",
+            "John Lammie",
             "Nikolaus Correll"
           ]
         },
@@ -1088,7 +1109,7 @@
           "title": "New Directions: Wireless Robotic Materials",
           "year": 2017,
           "date": "2017-08-15",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/1708.04677",
           "pdfs": [
             "https://arxiv.org/pdf/1708.04677"
@@ -1255,7 +1276,7 @@
           "title": "Sparser Sparse Roadmaps",
           "year": 2016,
           "date": "2016-10-24",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/1610.07671",
           "pdfs": [
             "https://arxiv.org/pdf/1610.07671"
@@ -1345,7 +1366,7 @@
           "title": "Distributed Machine Learning in Materials that Couple Sensing, Actuation, Computation and Communication",
           "year": 2016,
           "date": "2016-06-11",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/1606.03508",
           "pdfs": [
             "https://arxiv.org/pdf/1606.03508"
@@ -1361,7 +1382,7 @@
           "title": "Morphological and Embedded Computation in a Self-contained Soft Robotic Hand",
           "year": 2016,
           "date": "2016-05-02",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/1605.00354",
           "pdfs": [
             "https://arxiv.org/pdf/1605.00354"
@@ -1616,8 +1637,10 @@
           "year": 2015,
           "date": "2015-01-01",
           "venue": "Springer eBooks",
-          "pdf": null,
-          "pdfs": [],
+          "pdf": "https://kops.uni-konstanz.de/bitstreams/51204974-45df-49e6-aad5-f85c23a86841/download",
+          "pdfs": [
+            "https://kops.uni-konstanz.de/bitstreams/51204974-45df-49e6-aad5-f85c23a86841/download"
+          ],
           "authors": [
             "Nikolaus Correll",
             "Heiko Hamann"
@@ -1703,8 +1726,10 @@
           "year": 2014,
           "date": "2014-05-23",
           "venue": "The Conversation",
-          "pdf": null,
-          "pdfs": [],
+          "pdf": "https://doi.org/10.64628/ab.tf7xf5cj5",
+          "pdfs": [
+            "https://doi.org/10.64628/ab.tf7xf5cj5"
+          ],
           "authors": [
             "Nikolaus Correll"
           ]
@@ -1841,7 +1866,7 @@
           "authors": [
             "Jeeeun Kim",
             "Mike Kasper",
-            "TOM P. YEH",
+            "Tom P. Yeh",
             "Nikolaus Correll"
           ]
         },
@@ -1851,7 +1876,7 @@
           "title": "Reducing the Barrier to Entry of Complex Robotic Software: a MoveIt! Case Study",
           "year": 2014,
           "date": "2014-01-01",
-          "venue": "arXiv (Cornell University)",
+          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/1404.3785",
           "pdfs": [
             "https://arxiv.org/pdf/1404.3785",
@@ -1907,8 +1932,10 @@
           "year": 2013,
           "date": "2013-12-06",
           "venue": "The Conversation",
-          "pdf": null,
-          "pdfs": [],
+          "pdf": "https://doi.org/10.64628/ab.scjcd44hx",
+          "pdfs": [
+            "https://doi.org/10.64628/ab.scjcd44hx"
+          ],
           "authors": [
             "Nikolaus Correll"
           ]
@@ -2134,9 +2161,9 @@
           "year": 2012,
           "date": "2012-09-05",
           "venue": "Springer tracts in advanced robotics",
-          "pdf": "http://d-nb.info/102454866X/04",
+          "pdf": "https://d-nb.info/102454866X/04",
           "pdfs": [
-            "http://d-nb.info/102454866X/04"
+            "https://d-nb.info/102454866X/04"
           ],
           "authors": [
             "Alcherio Martinoli",
@@ -2221,9 +2248,9 @@
           "year": 2011,
           "date": "2011-04-01",
           "venue": "The International Journal of Robotics Research",
-          "pdf": "http://infoscience.epfl.ch/record/166964",
+          "pdf": "https://infoscience.epfl.ch/bitstreams/ca02ab92-9795-4d20-8ff6-7314fc93411d/download",
           "pdfs": [
-            "http://infoscience.epfl.ch/record/166964"
+            "https://infoscience.epfl.ch/bitstreams/ca02ab92-9795-4d20-8ff6-7314fc93411d/download"
           ],
           "authors": [
             "Nikolaus Correll",
@@ -2270,9 +2297,9 @@
           "year": 2011,
           "date": "2011-01-01",
           "venue": "CU Scholar (University of Colorado Boulder)",
-          "pdf": "http://scholar.colorado.edu/downloads/n009w316w",
+          "pdf": "https://scholar.colorado.edu/downloads/n009w316w",
           "pdfs": [
-            "http://scholar.colorado.edu/downloads/n009w316w"
+            "https://scholar.colorado.edu/downloads/n009w316w"
           ],
           "authors": [
             "Erik E. Komendera",
@@ -2416,7 +2443,7 @@
           "authors": [
             "Nikolaus Correll",
             "Jonathan R. Bachrach",
-            "D. Vickery",
+            "Dan Vickery",
             "Daniela L. Rus"
           ]
         },
@@ -2746,7 +2773,7 @@
           "authors": [
             "Nikolaus Correll",
             "Gr\u00e9gory Sempo",
-            "Y.L. de Meneses",
+            "Yuri L\u00f3pez de Meneses",
             "Jos\u00e9 Halloy",
             "Jean\u2010Louis Deneubourg",
             "Alcherio Martinoli"
@@ -2831,9 +2858,9 @@
           "year": 2002,
           "date": "2002-01-01",
           "venue": "Lund University Publications Student Papers (Lund University)",
-          "pdf": "http://lup.lub.lu.se/student-papers/record/8848179/file/8859472.pdf",
+          "pdf": "https://lup.lub.lu.se/student-papers/record/8848179/file/8859472.pdf",
           "pdfs": [
-            "http://lup.lub.lu.se/student-papers/record/8848179/file/8859472.pdf"
+            "https://lup.lub.lu.se/student-papers/record/8848179/file/8859472.pdf"
           ],
           "authors": [
             "Nikolaus Correll"
