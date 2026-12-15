@@ -1,6 +1,6 @@
 {
   "source": "open-access PDFs (teaser figure, LLM- or heuristic-selected)",
-  "count": 67,
+  "count": 70,
   "images": {
     "egocentric tactile and proximity sensors as observation priors for humanoid collision avoidance": "assets/pubs/auto/egocentric-tactile-and-proximity-sensors-as-observation-prio.webp",
     "liquid networks with mixture density heads for efficient imitation learning": "assets/pubs/auto/liquid-networks-with-mixture-density-heads-for-efficient-imi.webp",
@@ -68,7 +68,10 @@
     "ego2sim2humanoid agentic real to sim for learning loco manipulation vlas without robot demonstrations": "assets/pubs/auto/ego2sim2humanoid-agentic-real-to-sim-for-learning-loco-manip.webp",
     "multimodal perception using embedded proximity and force sensors for robotic grasping": "assets/pubs/auto/multimodal-perception-using-embedded-proximity-and-force-sen.webp",
     "intelligent rf based gesture input devices implemented using e textiles": "assets/pubs/auto/intelligent-rf-based-gesture-input-devices-implemented-using.webp",
-    "probabilistic modeling of swarming systems": "assets/pubs/auto/probabilistic-modeling-of-swarming-systems.webp"
+    "probabilistic modeling of swarming systems": "assets/pubs/auto/probabilistic-modeling-of-swarming-systems.webp",
+    "integrated proximity contact and force sensing using elastomer embedded commodity proximity sensors": "assets/pubs/auto/integrated-proximity-contact-and-force-sensing-using-elastom.webp",
+    "distributed camouflage for swarm robotics and smart materials": "assets/pubs/auto/distributed-camouflage-for-swarm-robotics-and-smart-material.webp",
+    "wireless robotic materials": "assets/pubs/auto/wireless-robotic-materials.webp"
   },
   "first_page": [
     "6 dof visual servoing using the lie group of affine transformations",

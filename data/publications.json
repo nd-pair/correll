@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30 19:08 UTC",
+  "generated": "2026-12-15 01:35 UTC",
   "source": "OpenAlex (https://openalex.org)",
   "total": 159,
   "years": [
@@ -351,7 +351,7 @@
           ],
           "authors": [
             "Carson Kohlbrenner",
-            "Murray, Mitchell",
+            "Mitchell Murray",
             "Yutong Zhang",
             "Caleb Escobedo",
             "Thomas Dunnington",
@@ -409,8 +409,8 @@
           "authors": [
             "Claire Le Goues",
             "Sebastian G. Elbaum",
-            "Anthony, David",
-            "Celik, Z. Berkay",
+            "David Anthony",
+            "Z. Berkay Celik",
             "Mauricio Castillo\u2010Effen",
             "Nikolaus Correll",
             "Pooyan Jamshidi",
@@ -836,7 +836,7 @@
           ],
           "authors": [
             "Nikolaus Correll",
-            "Ray  Henry Baughman",
+            "Ray H. Baughman",
             "Richard M. Voyles",
             "Lining Yao",
             "Dan Inman"
@@ -964,8 +964,10 @@
           "year": 2018,
           "date": "2018-04-21",
           "venue": "Autonomous Robots",
-          "pdf": null,
-          "pdfs": [],
+          "pdf": "https://www.osti.gov/servlets/purl/1478224",
+          "pdfs": [
+            "https://www.osti.gov/servlets/purl/1478224"
+          ],
           "authors": [
             "Radhen Patel",
             "Rebecca Cox",
@@ -1003,21 +1005,6 @@
           ]
         },
         {
-          "id": "https://openalex.org/W2759401673",
-          "doi": "https://doi.org/10.1007/978-3-319-73008-0_25",
-          "title": "Distributed Camouflage for Swarm Robotics and Smart Materials",
-          "year": 2018,
-          "date": "2018-03-14",
-          "venue": "Springer proceedings in advanced robotics",
-          "pdf": null,
-          "pdfs": [],
-          "authors": [
-            "Yang Li",
-            "John Klingner",
-            "Nikolaus Correll"
-          ]
-        },
-        {
           "id": "https://openalex.org/W2787893308",
           "doi": "https://doi.org/10.1007/s10514-018-9714-9",
           "title": "Dynamic teams of robots as ad hoc distributed computers: reducing the complexity of multi-robot motion planning via subspace selection",
@@ -1028,6 +1015,23 @@
           "pdfs": [],
           "authors": [
             "Michael Otte",
+            "Nikolaus Correll"
+          ]
+        },
+        {
+          "id": "https://openalex.org/W2886057219",
+          "doi": "https://doi.org/10.1007/s10514-018-9717-6",
+          "title": "Distributed camouflage for swarm robotics and smart materials",
+          "year": 2018,
+          "date": "2018-02-21",
+          "venue": "Autonomous Robots",
+          "pdf": "https://arxiv.org/pdf/1709.07051",
+          "pdfs": [
+            "https://arxiv.org/pdf/1709.07051"
+          ],
+          "authors": [
+            "Yang Li",
+            "John Klingner",
             "Nikolaus Correll"
           ]
         },
@@ -1067,7 +1071,7 @@
     },
     {
       "year": 2017,
-      "count": 12,
+      "count": 11,
       "items": [
         {
           "id": "https://openalex.org/W2769044080",
@@ -1076,10 +1080,8 @@
           "year": 2017,
           "date": "2017-11-22",
           "venue": "Science Robotics",
-          "pdf": "http://infoscience.epfl.ch/record/232608",
-          "pdfs": [
-            "http://infoscience.epfl.ch/record/232608"
-          ],
+          "pdf": null,
+          "pdfs": [],
           "authors": [
             "Yi\u011fit Meng\u00fc\u00e7",
             "Nikolaus Correll",
@@ -1094,29 +1096,13 @@
           "year": 2017,
           "date": "2017-11-06",
           "venue": "ACM Conference on Embedded Networked Sensor Systems (SenSys)",
-          "pdf": null,
-          "pdfs": [],
-          "authors": [
-            "Nikolaus Correll",
-            "Prabal Dutta",
-            "Richard Y. Han",
-            "Kristofer S. J. Pister"
-          ]
-        },
-        {
-          "id": "https://openalex.org/W2749018315",
-          "doi": "https://doi.org/10.48550/arxiv.1708.04677",
-          "title": "New Directions: Wireless Robotic Materials",
-          "year": 2017,
-          "date": "2017-08-15",
-          "venue": "arXiv",
           "pdf": "https://arxiv.org/pdf/1708.04677",
           "pdfs": [
             "https://arxiv.org/pdf/1708.04677"
           ],
           "authors": [
             "Nikolaus Correll",
-            "Prabal Dutta",
+            "Prabal K. Dutta",
             "Richard Y. Han",
             "Kristofer S. J. Pister"
           ]
@@ -1295,7 +1281,8 @@
           "venue": "IEEE Transactions on Automation Science and Engineering",
           "pdf": "https://arxiv.org/pdf/1601.05484",
           "pdfs": [
-            "https://arxiv.org/pdf/1601.05484"
+            "https://arxiv.org/pdf/1601.05484",
+            "https://dr.ntu.edu.sg/bitstream/10356/85746/1/Analysis%20and%20Observations%20From%20the%20First%20Amazon%20Picking%20Challenge.pdf"
           ],
           "authors": [
             "Nikolaus Correll",
@@ -1650,7 +1637,7 @@
     },
     {
       "year": 2014,
-      "count": 17,
+      "count": 18,
       "items": [
         {
           "id": "https://openalex.org/W2092077905",
@@ -1809,6 +1796,21 @@
             "Michael McEvoy",
             "Erik E. Komendera",
             "Nikolaus Correll"
+          ]
+        },
+        {
+          "id": "https://openalex.org/W1993093786",
+          "doi": "https://doi.org/10.1109/tepra.2014.6869156",
+          "title": "Abstracting perception and manipulation in end-user robot programming using Sikuli",
+          "year": 2014,
+          "date": "2014-04-01",
+          "venue": "IEEE International Conference on Technologies for Practical Robot Applications",
+          "pdf": null,
+          "pdfs": [],
+          "authors": [
+            "Michael E. Kasper",
+            "Nikolaus Correll",
+            "Tom P. Yeh"
           ]
         },
         {
@@ -2323,8 +2325,8 @@
           "pdf": null,
           "pdfs": [],
           "authors": [
-            "D J Sutton",
-            "P T Klein",
+            "Daniel J. Sutton",
+            "Peter T. Klein",
             "Michael Otte",
             "Nikolaus Correll"
           ]
@@ -2494,9 +2496,9 @@
           "year": 2008,
           "date": "2008-11-26",
           "venue": "Robotics and Autonomous Systems",
-          "pdf": "http://infoscience.epfl.ch/record/134817",
+          "pdf": "https://infoscience.epfl.ch/bitstreams/12dd67f6-7563-4f52-88ce-5b6bc2df27c5/download",
           "pdfs": [
-            "http://infoscience.epfl.ch/record/134817"
+            "https://infoscience.epfl.ch/bitstreams/12dd67f6-7563-4f52-88ce-5b6bc2df27c5/download"
           ],
           "authors": [
             "Samuel Rutishauser",
@@ -2577,10 +2579,8 @@
           "year": 2008,
           "date": "2008-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
-          "pdf": "http://infoscience.epfl.ch/record/114620",
-          "pdfs": [
-            "http://infoscience.epfl.ch/record/114620"
-          ],
+          "pdf": null,
+          "pdfs": [],
           "authors": [
             "Nikolaus Correll"
           ]
@@ -2773,7 +2773,7 @@
           "authors": [
             "Nikolaus Correll",
             "Gr\u00e9gory Sempo",
-            "Yuri L\u00f3pez de Meneses",
+            "Yuri L. de Meneses",
             "Jos\u00e9 Halloy",
             "Jean\u2010Louis Deneubourg",
             "Alcherio Martinoli"
@@ -2786,9 +2786,9 @@
           "year": 2006,
           "date": "2006-03-09",
           "venue": "Springer tracts in advanced robotics",
-          "pdf": "http://infoscience.epfl.ch/record/28061",
+          "pdf": "https://infoscience.epfl.ch/bitstreams/571d7c7a-51a6-42f5-9a84-b3dbae06ebb3/download",
           "pdfs": [
-            "http://infoscience.epfl.ch/record/28061"
+            "https://infoscience.epfl.ch/bitstreams/571d7c7a-51a6-42f5-9a84-b3dbae06ebb3/download"
           ],
           "authors": [
             "Nikolaus Correll",
