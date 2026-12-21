@@ -1,12 +1,27 @@
 {
-  "generated": "2026-12-15 01:35 UTC",
+  "generated": "2026-12-21 15:12 UTC",
   "source": "OpenAlex (https://openalex.org)",
-  "total": 159,
+  "total": 160,
   "years": [
     {
       "year": 2026,
-      "count": 13,
+      "count": 14,
       "items": [
+        {
+          "id": "https://openalex.org/W7252427675",
+          "doi": "https://doi.org/10.48550/arxiv.2612.21387",
+          "title": "From general-purpose software to laboratory-specific methods: coding-agent-assisted animal tracking",
+          "year": 2026,
+          "date": "2026-12-14",
+          "venue": "arXiv",
+          "pdf": "https://arxiv.org/pdf/2612.21387",
+          "pdfs": [
+            "https://arxiv.org/pdf/2612.21387"
+          ],
+          "authors": [
+            "Nikolaus Correll"
+          ]
+        },
         {
           "id": "https://openalex.org/W7235598457",
           "doi": "https://doi.org/10.48550/arxiv.2611.19100",
@@ -37,7 +52,9 @@
           ],
           "authors": [
             "Chen Liu",
-            "Nikolaus Correll"
+            "Nikolaus Correll",
+            "Guangxin Yang",
+            "Junhan Sun"
           ]
         },
         {
@@ -681,7 +698,7 @@
             "Chad Mehlenbeck",
             "Abby King",
             "Elizabeth M. Lombardi",
-            "Kyri Baker",
+            "Kyri A. Baker",
             "Andy Kaufman",
             "Nikolaus Correll"
           ]
@@ -739,7 +756,7 @@
             "https://arxiv.org/pdf/1911.05884"
           ],
           "authors": [
-            "Felix von Drigalski",
+            "Felix VON DRIGALSKI",
             "Christian Schlette",
             "Martin Rudorfer",
             "Nikolaus Correll",
@@ -784,7 +801,7 @@
             "Sarah Aguasvivas Manzano",
             "Abby King",
             "Hayley Kinlaw",
-            "Kyri Baker",
+            "Kyri A. Baker",
             "Andy Kaufman",
             "Nikolaus Correll"
           ]
@@ -861,7 +878,7 @@
     },
     {
       "year": 2018,
-      "count": 13,
+      "count": 12,
       "items": [
         {
           "id": "https://openalex.org/W2896451911",
@@ -975,22 +992,6 @@
           ]
         },
         {
-          "id": "https://openalex.org/W4302169231",
-          "doi": null,
-          "title": "Multimodal Perception using Embedded Proximity and Force Sensors for Robotic Grasping.",
-          "year": 2018,
-          "date": "2018-03-29",
-          "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
-          "pdf": "https://www.osti.gov/biblio/1429771",
-          "pdfs": [
-            "https://www.osti.gov/biblio/1429771"
-          ],
-          "authors": [
-            "Rebecca Cox",
-            "Nikolaus Correll"
-          ]
-        },
-        {
           "id": "https://openalex.org/W2793703160",
           "doi": "https://doi.org/10.1007/978-3-319-73008-0_43",
           "title": "Distributed Convolutional Neural Networks for Human Activity Recognition in Wearable Robotics",
@@ -1071,7 +1072,7 @@
     },
     {
       "year": 2017,
-      "count": 11,
+      "count": 12,
       "items": [
         {
           "id": "https://openalex.org/W2769044080",
@@ -1154,6 +1155,22 @@
           "authors": [
             "Dana Hughes",
             "Alon Krauthammer",
+            "Nikolaus Correll"
+          ]
+        },
+        {
+          "id": "https://openalex.org/W4302169231",
+          "doi": null,
+          "title": "Multimodal Perception using Embedded Proximity and Force Sensors for Robotic Grasping.",
+          "year": 2017,
+          "date": "2017-05-01",
+          "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+          "pdf": "https://www.osti.gov/biblio/1429771",
+          "pdfs": [
+            "https://www.osti.gov/biblio/1429771"
+          ],
+          "authors": [
+            "Rebecca Cox",
             "Nikolaus Correll"
           ]
         },
@@ -2172,7 +2189,7 @@
             "Francesco Mondada",
             "Nikolaus Correll",
             "Gr\u00e9gory Mermoud",
-            "Magnus Egerstedt",
+            "Magnus B. Egerstedt",
             "M. Ani Hsieh",
             "Lynne E. Parker",
             "Kasper St\u00f8y"
@@ -2609,9 +2626,9 @@
           "year": 2008,
           "date": "2008-01-29",
           "venue": "Springer eBooks",
-          "pdf": "http://infoscience.epfl.ch/record/160993",
+          "pdf": "https://infoscience.epfl.ch/bitstreams/37e954b0-e125-443d-8328-fb71635994ed/download",
           "pdfs": [
-            "http://infoscience.epfl.ch/record/160993"
+            "https://infoscience.epfl.ch/bitstreams/37e954b0-e125-443d-8328-fb71635994ed/download"
           ],
           "authors": [
             "Nikolaus Correll",
@@ -2818,9 +2835,9 @@
           "year": 2006,
           "date": "2006-01-01",
           "venue": "IFAC Proceedings Volumes",
-          "pdf": "http://infoscience.epfl.ch/record/83906",
+          "pdf": "https://infoscience.epfl.ch/bitstreams/2a0615d9-cb9a-4310-b4d9-9285745c461e/download",
           "pdfs": [
-            "http://infoscience.epfl.ch/record/83906"
+            "https://infoscience.epfl.ch/bitstreams/2a0615d9-cb9a-4310-b4d9-9285745c461e/download"
           ],
           "authors": [
             "Nikolaus Correll",

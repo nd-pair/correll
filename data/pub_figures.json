@@ -1,6 +1,6 @@
 {
   "source": "open-access PDFs (teaser figure, LLM- or heuristic-selected)",
-  "count": 70,
+  "count": 72,
   "images": {
     "egocentric tactile and proximity sensors as observation priors for humanoid collision avoidance": "assets/pubs/auto/egocentric-tactile-and-proximity-sensors-as-observation-prio.webp",
     "liquid networks with mixture density heads for efficient imitation learning": "assets/pubs/auto/liquid-networks-with-mixture-density-heads-for-efficient-imi.webp",
@@ -71,7 +71,9 @@
     "probabilistic modeling of swarming systems": "assets/pubs/auto/probabilistic-modeling-of-swarming-systems.webp",
     "integrated proximity contact and force sensing using elastomer embedded commodity proximity sensors": "assets/pubs/auto/integrated-proximity-contact-and-force-sensing-using-elastom.webp",
     "distributed camouflage for swarm robotics and smart materials": "assets/pubs/auto/distributed-camouflage-for-swarm-robotics-and-smart-material.webp",
-    "wireless robotic materials": "assets/pubs/auto/wireless-robotic-materials.webp"
+    "wireless robotic materials": "assets/pubs/auto/wireless-robotic-materials.webp",
+    "from general purpose software to laboratory specific methods coding agent assisted animal tracking": "assets/pubs/auto/from-general-purpose-software-to-laboratory-specific-methods.webp",
+    "comparing coordination schemes for miniature robotic swarms a case study in boundary coverage of regular structures": "assets/pubs/auto/comparing-coordination-schemes-for-miniature-robotic-swarms-.webp"
   },
   "first_page": [
     "6 dof visual servoing using the lie group of affine transformations",
