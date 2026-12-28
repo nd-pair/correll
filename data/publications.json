@@ -14,6 +14,7 @@
           "year": 2026,
           "date": "2026-12-14",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2612.21387",
           "pdfs": [
             "https://arxiv.org/pdf/2612.21387"
@@ -29,6 +30,7 @@
           "year": 2026,
           "date": "2026-11-14",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2611.19100",
           "pdfs": [
             "https://arxiv.org/pdf/2611.19100"
@@ -46,6 +48,7 @@
           "year": 2026,
           "date": "2026-11-14",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2611.19196",
           "pdfs": [
             "https://arxiv.org/pdf/2611.19196"
@@ -64,6 +67,7 @@
           "year": 2026,
           "date": "2026-11-11",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2611.15928",
           "pdfs": [
             "https://arxiv.org/pdf/2611.15928"
@@ -84,6 +88,7 @@
           "year": 2026,
           "date": "2026-11-02",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+          "type": "dataset",
           "pdf": "https://doi.org/10.5281/zenodo.23875225",
           "pdfs": [
             "https://doi.org/10.5281/zenodo.23875225"
@@ -99,6 +104,7 @@
           "year": 2026,
           "date": "2026-10-22",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2610.31891",
           "pdfs": [
             "https://arxiv.org/pdf/2610.31891"
@@ -119,6 +125,7 @@
           "year": 2026,
           "date": "2026-08-21",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2608.21550",
           "pdfs": [
             "https://arxiv.org/pdf/2608.21550"
@@ -150,6 +157,7 @@
           "year": 2026,
           "date": "2026-08-01",
           "venue": "IEEE International Conference on Automation Science and Engineering (CASE)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -167,6 +175,7 @@
           "year": 2026,
           "date": "2026-04-28",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2604.25554",
           "pdfs": [
             "https://arxiv.org/pdf/2604.25554"
@@ -187,6 +196,7 @@
           "year": 2026,
           "date": "2026-03-28",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2603.27058",
           "pdfs": [
             "https://arxiv.org/pdf/2603.27058"
@@ -202,6 +212,7 @@
           "year": 2026,
           "date": "2026-03-19",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2603.18520",
           "pdfs": [
             "https://arxiv.org/pdf/2603.18520"
@@ -221,6 +232,7 @@
           "year": 2026,
           "date": "2026-03-10",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2603.09051",
           "pdfs": [
             "https://arxiv.org/pdf/2603.09051"
@@ -243,6 +255,7 @@
           "year": 2026,
           "date": "2026-03-09",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2603.08961",
           "pdfs": [
             "https://arxiv.org/pdf/2603.08961"
@@ -263,6 +276,7 @@
           "year": 2026,
           "date": "2026-03-09",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2603.08988",
           "pdfs": [
             "https://arxiv.org/pdf/2603.08988"
@@ -286,6 +300,7 @@
           "year": 2025,
           "date": "2025-05-24",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2505.18792",
           "pdfs": [
             "https://arxiv.org/pdf/2505.18792"
@@ -303,6 +318,7 @@
           "year": 2025,
           "date": "2025-05-14",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2505.09731",
           "pdfs": [
             "https://arxiv.org/pdf/2505.09731"
@@ -321,6 +337,7 @@
           "year": 2025,
           "date": "2025-04-16",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2504.11827",
           "pdfs": [
             "https://arxiv.org/pdf/2504.11827"
@@ -337,6 +354,7 @@
           "year": 2025,
           "date": "2025-01-12",
           "venue": "Conference on Robot Learning",
+          "type": "conference-paper",
           "pdf": "https://raw.githubusercontent.com/mlresearch/v270/main/assets/xie25a/xie25a.pdf",
           "pdfs": [
             "https://raw.githubusercontent.com/mlresearch/v270/main/assets/xie25a/xie25a.pdf",
@@ -362,6 +380,7 @@
           "year": 2024,
           "date": "2024-12-01",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2412.00689",
           "pdfs": [
             "https://arxiv.org/pdf/2412.00689"
@@ -384,6 +403,7 @@
           "year": 2024,
           "date": "2024-10-17",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2410.13124",
           "pdfs": [
             "https://arxiv.org/pdf/2410.13124"
@@ -401,6 +421,7 @@
           "year": 2024,
           "date": "2024-02-08",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2402.06018",
           "pdfs": [
             "https://arxiv.org/pdf/2402.06018"
@@ -419,6 +440,7 @@
           "year": 2024,
           "date": "2024-01-22",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/2401.12317",
           "pdfs": [
             "https://arxiv.org/pdf/2401.12317"
@@ -449,6 +471,7 @@
           "year": 2023,
           "date": "2023-10-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": "https://arxiv.org/pdf/2301.10846",
           "pdfs": [
             "https://arxiv.org/pdf/2301.10846"
@@ -465,6 +488,7 @@
           "year": 2023,
           "date": "2023-07-31",
           "venue": "Nature Communications",
+          "type": "article",
           "pdf": "https://www.nature.com/articles/s41467-023-39842-2.pdf",
           "pdfs": [
             "https://www.nature.com/articles/s41467-023-39842-2.pdf",
@@ -492,6 +516,7 @@
           "year": 2023,
           "date": "2023-04-24",
           "venue": "International IEEE/EMBS Conference on Neural Engineering",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -513,6 +538,7 @@
           "year": 2022,
           "date": "2022-10-03",
           "venue": "Journal of Composite Materials",
+          "type": "article",
           "pdf": "https://arxiv.org/pdf/2205.10940",
           "pdfs": [
             "https://arxiv.org/pdf/2205.10940"
@@ -534,6 +560,7 @@
           "year": 2022,
           "date": "2022-09-09",
           "venue": "IEEE Transactions on Robotics",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -554,6 +581,7 @@
           "year": 2022,
           "date": "2022-05-02",
           "venue": "IEEE Transactions on Robotics",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -572,6 +600,7 @@
           "year": 2022,
           "date": "2022-05-01",
           "venue": "Artificial Life and Robotics",
+          "type": "article",
           "pdf": "https://arxiv.org/pdf/1912.00951",
           "pdfs": [
             "https://arxiv.org/pdf/1912.00951"
@@ -595,6 +624,7 @@
           "year": 2021,
           "date": "2021-12-20",
           "venue": "De Gruyter eBooks",
+          "type": "editorial",
           "pdf": "https://www.degruyter.com/document/doi/10.1515/9783110562064-010/pdf",
           "pdfs": [
             "https://www.degruyter.com/document/doi/10.1515/9783110562064-010/pdf"
@@ -612,6 +642,7 @@
           "year": 2021,
           "date": "2021-12-01",
           "venue": "Soft Robotics",
+          "type": "article",
           "pdf": "https://arxiv.org/pdf/2009.06852",
           "pdfs": [
             "https://arxiv.org/pdf/2009.06852"
@@ -637,6 +668,7 @@
           "year": 2021,
           "date": "2021-03-28",
           "venue": "Springer proceedings in advanced robotics",
+          "type": "conference-paper",
           "pdf": "https://arxiv.org/pdf/2101.01139",
           "pdfs": [
             "https://arxiv.org/pdf/2101.01139"
@@ -656,6 +688,7 @@
           "year": 2021,
           "date": "2021-03-17",
           "venue": "IEEE Robotics & Automation Magazine",
+          "type": "article",
           "pdf": "https://eprints.whiterose.ac.uk/id/eprint/172917/1/RAM20_Hackathon%20%284%29.pdf",
           "pdfs": [
             "https://eprints.whiterose.ac.uk/id/eprint/172917/1/RAM20_Hackathon%20%284%29.pdf",
@@ -688,6 +721,7 @@
           "year": 2020,
           "date": "2020-07-04",
           "venue": "Acta Astronautica",
+          "type": "article",
           "pdf": "https://www.sciencedirect.com/science/article/am/pii/S0094576520304185",
           "pdfs": [
             "https://www.sciencedirect.com/science/article/am/pii/S0094576520304185"
@@ -710,6 +744,7 @@
           "year": 2020,
           "date": "2020-04-15",
           "venue": "Robotics and Autonomous Systems",
+          "type": "editorial",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -724,6 +759,7 @@
           "year": 2020,
           "date": "2020-03-19",
           "venue": "IEEE Robotics and Automation Letters",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -751,6 +787,7 @@
           "year": 2019,
           "date": "2019-12-26",
           "venue": "Advanced Robotics",
+          "type": "article",
           "pdf": "https://arxiv.org/pdf/1911.05884",
           "pdfs": [
             "https://arxiv.org/pdf/1911.05884"
@@ -773,6 +810,7 @@
           "year": 2019,
           "date": "2019-10-04",
           "venue": "Robotics and Autonomous Systems",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -788,6 +826,7 @@
           "year": 2019,
           "date": "2019-07-07",
           "venue": "ThinkTech (Texas Tech University)",
+          "type": "article",
           "pdf": "https://ttu-ir.tdl.org/bitstreams/63dce9f5-fda0-4b51-b10d-dbf9c97d80f4/download",
           "pdfs": [
             "https://ttu-ir.tdl.org/bitstreams/63dce9f5-fda0-4b51-b10d-dbf9c97d80f4/download"
@@ -813,6 +852,7 @@
           "year": 2019,
           "date": "2019-06-13",
           "venue": "The International Journal of Robotics Research",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -828,6 +868,7 @@
           "year": 2019,
           "date": "2019-04-01",
           "venue": "Advances in Mechanical Engineering",
+          "type": "article",
           "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/1687814019844643",
           "pdfs": [
             "https://journals.sagepub.com/doi/pdf/10.1177/1687814019844643"
@@ -847,6 +888,7 @@
           "year": 2019,
           "date": "2019-03-25",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/1903.10480",
           "pdfs": [
             "https://arxiv.org/pdf/1903.10480"
@@ -866,6 +908,7 @@
           "year": 2019,
           "date": "2019-01-01",
           "venue": "Springer proceedings in advanced robotics",
+          "type": "book",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -887,6 +930,7 @@
           "year": 2018,
           "date": "2018-10-19",
           "venue": "Elsevier eBooks",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -900,6 +944,7 @@
           "year": 2018,
           "date": "2018-10-12",
           "venue": "Soft Robotics",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -914,6 +959,7 @@
           "year": 2018,
           "date": "2018-10-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -934,6 +980,7 @@
           "year": 2018,
           "date": "2018-09-11",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/1809.04171",
           "pdfs": [
             "https://arxiv.org/pdf/1809.04171"
@@ -950,6 +997,7 @@
           "year": 2018,
           "date": "2018-07-15",
           "venue": "Communications in computer and information science",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -965,6 +1013,7 @@
           "year": 2018,
           "date": "2018-07-15",
           "venue": "Communications in computer and information science",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -981,6 +1030,7 @@
           "year": 2018,
           "date": "2018-04-21",
           "venue": "Autonomous Robots",
+          "type": "article",
           "pdf": "https://www.osti.gov/servlets/purl/1478224",
           "pdfs": [
             "https://www.osti.gov/servlets/purl/1478224"
@@ -998,6 +1048,7 @@
           "year": 2018,
           "date": "2018-03-14",
           "venue": "Springer proceedings in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1012,6 +1063,7 @@
           "year": 2018,
           "date": "2018-02-27",
           "venue": "Autonomous Robots",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1026,6 +1078,7 @@
           "year": 2018,
           "date": "2018-02-21",
           "venue": "Autonomous Robots",
+          "type": "article",
           "pdf": "https://arxiv.org/pdf/1709.07051",
           "pdfs": [
             "https://arxiv.org/pdf/1709.07051"
@@ -1043,6 +1096,7 @@
           "year": 2018,
           "date": "2018-01-30",
           "venue": "IEEE Robotics and Automation Letters",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1058,6 +1112,7 @@
           "year": 2018,
           "date": "2018-01-01",
           "venue": "Procedia Manufacturing",
+          "type": "article",
           "pdf": "https://www.sciencedirect.com/science/article/pii/S2351978918305389/pdf",
           "pdfs": [
             "https://www.sciencedirect.com/science/article/pii/S2351978918305389/pdf"
@@ -1081,6 +1136,7 @@
           "year": 2017,
           "date": "2017-11-22",
           "venue": "Science Robotics",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1097,6 +1153,7 @@
           "year": 2017,
           "date": "2017-11-06",
           "venue": "ACM Conference on Embedded Networked Sensor Systems (SenSys)",
+          "type": "conference-paper",
           "pdf": "https://arxiv.org/pdf/1708.04677",
           "pdfs": [
             "https://arxiv.org/pdf/1708.04677"
@@ -1115,6 +1172,7 @@
           "year": 2017,
           "date": "2017-07-25",
           "venue": "Springer proceedings in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1129,6 +1187,7 @@
           "year": 2017,
           "date": "2017-05-31",
           "venue": "Advanced Engineering Materials",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1150,6 +1209,7 @@
           "year": 2017,
           "date": "2017-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1165,6 +1225,7 @@
           "year": 2017,
           "date": "2017-05-01",
           "venue": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+          "type": "report",
           "pdf": "https://www.osti.gov/biblio/1429771",
           "pdfs": [
             "https://www.osti.gov/biblio/1429771"
@@ -1181,6 +1242,7 @@
           "year": 2017,
           "date": "2017-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1196,6 +1258,7 @@
           "year": 2017,
           "date": "2017-03-30",
           "venue": "The Conversation",
+          "type": "other",
           "pdf": "https://doi.org/10.64628/aai.mjydkpyx7",
           "pdfs": [
             "https://doi.org/10.64628/aai.mjydkpyx7"
@@ -1211,6 +1274,7 @@
           "year": 2017,
           "date": "2017-03-21",
           "venue": "Springer proceedings in advanced robotics",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1226,6 +1290,7 @@
           "year": 2017,
           "date": "2017-01-24",
           "venue": "Sensors",
+          "type": "article",
           "pdf": "https://www.mdpi.com/1424-8220/17/2/219/pdf?version=1485237318",
           "pdfs": [
             "https://www.mdpi.com/1424-8220/17/2/219/pdf?version=1485237318"
@@ -1244,6 +1309,7 @@
           "year": 2017,
           "date": "2017-01-01",
           "venue": null,
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1260,6 +1326,7 @@
           "year": 2017,
           "date": "2017-01-01",
           "venue": "National Conference on Artificial Intelligence",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1280,6 +1347,7 @@
           "year": 2016,
           "date": "2016-10-24",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/1610.07671",
           "pdfs": [
             "https://arxiv.org/pdf/1610.07671"
@@ -1296,6 +1364,7 @@
           "year": 2016,
           "date": "2016-10-05",
           "venue": "IEEE Transactions on Automation Science and Engineering",
+          "type": "article",
           "pdf": "https://arxiv.org/pdf/1601.05484",
           "pdfs": [
             "https://arxiv.org/pdf/1601.05484",
@@ -1321,6 +1390,7 @@
           "year": 2016,
           "date": "2016-09-28",
           "venue": "PLoS ONE",
+          "type": "article",
           "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0162768&type=printable",
           "pdfs": [
             "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0162768&type=printable",
@@ -1340,6 +1410,7 @@
           "year": 2016,
           "date": "2016-08-10",
           "venue": "Lecture notes in computer science",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1355,6 +1426,7 @@
           "year": 2016,
           "date": "2016-06-27",
           "venue": "Robotics: Science and Systems",
+          "type": "conference-paper",
           "pdf": "https://doi.org/10.15607/rss.2016.xii.035",
           "pdfs": [
             "https://doi.org/10.15607/rss.2016.xii.035"
@@ -1371,6 +1443,7 @@
           "year": 2016,
           "date": "2016-06-11",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/1606.03508",
           "pdfs": [
             "https://arxiv.org/pdf/1606.03508"
@@ -1387,6 +1460,7 @@
           "year": 2016,
           "date": "2016-05-02",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/1605.00354",
           "pdfs": [
             "https://arxiv.org/pdf/1605.00354"
@@ -1404,6 +1478,7 @@
           "year": 2016,
           "date": "2016-04-28",
           "venue": "Swarm Intelligence",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1419,6 +1494,7 @@
           "year": 2016,
           "date": "2016-01-15",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1434,6 +1510,7 @@
           "year": 2016,
           "date": "2016-01-01",
           "venue": "Procedia Technology",
+          "type": "article",
           "pdf": "https://www.sciencedirect.com/science/article/pii/S2212017316303498/pdf",
           "pdfs": [
             "https://www.sciencedirect.com/science/article/pii/S2212017316303498/pdf"
@@ -1456,6 +1533,7 @@
           "year": 2015,
           "date": "2015-11-13",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1470,6 +1548,7 @@
           "year": 2015,
           "date": "2015-11-13",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1485,6 +1564,7 @@
           "year": 2015,
           "date": "2015-11-13",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1499,6 +1579,7 @@
           "year": 2015,
           "date": "2015-11-09",
           "venue": "INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1515,6 +1596,7 @@
           "year": 2015,
           "date": "2015-10-19",
           "venue": "The International Journal of Robotics Research",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1529,6 +1611,7 @@
           "year": 2015,
           "date": "2015-09-09",
           "venue": "Bioinspiration & Biomimetics",
+          "type": "article",
           "pdf": "https://iopscience.iop.org/article/10.1088/1748-3190/10/5/055002/pdf",
           "pdfs": [
             "https://iopscience.iop.org/article/10.1088/1748-3190/10/5/055002/pdf"
@@ -1545,6 +1628,7 @@
           "year": 2015,
           "date": "2015-09-08",
           "venue": "ACM Transactions on Autonomous and Adaptive Systems",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1562,6 +1646,7 @@
           "year": 2015,
           "date": "2015-09-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1576,6 +1661,7 @@
           "year": 2015,
           "date": "2015-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": "https://arxiv.org/pdf/1411.0802",
           "pdfs": [
             "https://arxiv.org/pdf/1411.0802"
@@ -1595,6 +1681,7 @@
           "year": 2015,
           "date": "2015-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1612,6 +1699,7 @@
           "year": 2015,
           "date": "2015-03-19",
           "venue": "Science",
+          "type": "review",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1626,6 +1714,7 @@
           "year": 2015,
           "date": "2015-01-15",
           "venue": "International Conference on Tangible, Embedded, and Embodied Interaction (TEI)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1641,6 +1730,7 @@
           "year": 2015,
           "date": "2015-01-01",
           "venue": "Springer eBooks",
+          "type": "book-chapter",
           "pdf": "https://kops.uni-konstanz.de/bitstreams/51204974-45df-49e6-aad5-f85c23a86841/download",
           "pdfs": [
             "https://kops.uni-konstanz.de/bitstreams/51204974-45df-49e6-aad5-f85c23a86841/download"
@@ -1663,6 +1753,7 @@
           "year": 2014,
           "date": "2014-09-13",
           "venue": "ACM International Symposium on Wearable Computers (ISWC)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1678,6 +1769,7 @@
           "year": 2014,
           "date": "2014-09-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": "https://arxiv.org/pdf/1402.2735",
           "pdfs": [
             "https://arxiv.org/pdf/1402.2735"
@@ -1695,6 +1787,7 @@
           "year": 2014,
           "date": "2014-09-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1712,6 +1805,7 @@
           "year": 2014,
           "date": "2014-06-01",
           "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+          "type": "conference-paper",
           "pdf": "https://zenodo.org/record/1178786",
           "pdfs": [
             "https://zenodo.org/record/1178786"
@@ -1730,6 +1824,7 @@
           "year": 2014,
           "date": "2014-05-23",
           "venue": "The Conversation",
+          "type": "other",
           "pdf": "https://doi.org/10.64628/ab.tf7xf5cj5",
           "pdfs": [
             "https://doi.org/10.64628/ab.tf7xf5cj5"
@@ -1745,6 +1840,7 @@
           "year": 2014,
           "date": "2014-05-11",
           "venue": "Proceedings of the International Conference on Automated Planning and Scheduling",
+          "type": "conference-paper",
           "pdf": "https://ojs.aaai.org/index.php/ICAPS/article/download/13660/13509",
           "pdfs": [
             "https://ojs.aaai.org/index.php/ICAPS/article/download/13660/13509"
@@ -1761,6 +1857,7 @@
           "year": 2014,
           "date": "2014-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1777,6 +1874,7 @@
           "year": 2014,
           "date": "2014-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1791,6 +1889,7 @@
           "year": 2014,
           "date": "2014-04-01",
           "venue": "IEEE International Conference on Technologies for Practical Robot Applications",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1807,6 +1906,7 @@
           "year": 2014,
           "date": "2014-04-01",
           "venue": "IEEE International Conference on Technologies for Practical Robot Applications",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1822,6 +1922,7 @@
           "year": 2014,
           "date": "2014-04-01",
           "venue": "IEEE International Conference on Technologies for Practical Robot Applications",
+          "type": "conference-abstract",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1837,6 +1938,7 @@
           "year": 2014,
           "date": "2014-03-10",
           "venue": "Journal of Composite Materials",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1851,6 +1953,7 @@
           "year": 2014,
           "date": "2014-02-16",
           "venue": "International Conference on Tangible, Embedded, and Embodied Interaction (TEI)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1866,6 +1969,7 @@
           "year": 2014,
           "date": "2014-01-01",
           "venue": "Applied Mechanics and Materials",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1880,6 +1984,7 @@
           "year": 2014,
           "date": "2014-01-01",
           "venue": "ACM Symposium on User Interface Software and Technology (UIST)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1896,6 +2001,7 @@
           "year": 2014,
           "date": "2014-01-01",
           "venue": "arXiv",
+          "type": "preprint",
           "pdf": "https://arxiv.org/pdf/1404.3785",
           "pdfs": [
             "https://arxiv.org/pdf/1404.3785",
@@ -1915,6 +2021,7 @@
           "year": 2014,
           "date": "2014-01-01",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1930,6 +2037,7 @@
           "year": 2014,
           "date": "2014-01-01",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1951,6 +2059,7 @@
           "year": 2013,
           "date": "2013-12-06",
           "venue": "The Conversation",
+          "type": "other",
           "pdf": "https://doi.org/10.64628/ab.scjcd44hx",
           "pdfs": [
             "https://doi.org/10.64628/ab.scjcd44hx"
@@ -1966,6 +2075,7 @@
           "year": 2013,
           "date": "2013-11-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -1981,6 +2091,7 @@
           "year": 2013,
           "date": "2013-08-20",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": "https://hdl.handle.net/1721.1/137188",
           "pdfs": [
             "https://hdl.handle.net/1721.1/137188"
@@ -2000,6 +2111,7 @@
           "year": 2013,
           "date": "2013-08-20",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2014,6 +2126,7 @@
           "year": 2013,
           "date": "2013-05-23",
           "venue": "Pan Stanford eBooks",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2032,6 +2145,7 @@
           "year": 2013,
           "date": "2013-05-23",
           "venue": null,
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2046,6 +2160,7 @@
           "year": 2013,
           "date": "2013-04-01",
           "venue": "IEEE International Conference on Technologies for Practical Robot Applications",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2061,6 +2176,7 @@
           "year": 2013,
           "date": "2013-02-10",
           "venue": "International Conference on Tangible, Embedded, and Embodied Interaction (TEI)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2076,6 +2192,7 @@
           "year": 2013,
           "date": "2013-01-31",
           "venue": "IEEE Transactions on Robotics",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2090,6 +2207,7 @@
           "year": 2013,
           "date": "2013-01-01",
           "venue": "IEEE Workshop on Robot Vision (WORV)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2111,6 +2229,7 @@
           "year": 2012,
           "date": "2012-11-01",
           "venue": "IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2128,6 +2247,7 @@
           "year": 2012,
           "date": "2012-10-19",
           "venue": "IEEE Transactions on Education",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2143,6 +2263,7 @@
           "year": 2012,
           "date": "2012-09-21",
           "venue": "IGI Global eBooks",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2160,6 +2281,7 @@
           "year": 2012,
           "date": "2012-09-11",
           "venue": "AIAA SPACE Conference & Exposition",
+          "type": "conference-paper",
           "pdf": "https://ntrs.nasa.gov/api/citations/20120014279/downloads/20120014279.pdf",
           "pdfs": [
             "https://ntrs.nasa.gov/api/citations/20120014279/downloads/20120014279.pdf"
@@ -2180,6 +2302,7 @@
           "year": 2012,
           "date": "2012-09-05",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book",
           "pdf": "https://d-nb.info/102454866X/04",
           "pdfs": [
             "https://d-nb.info/102454866X/04"
@@ -2202,6 +2325,7 @@
           "year": 2012,
           "date": "2012-09-05",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2216,6 +2340,7 @@
           "year": 2012,
           "date": "2012-01-01",
           "venue": "Lecture notes in computer science",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2237,6 +2362,7 @@
           "year": 2011,
           "date": "2011-09-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2252,6 +2378,7 @@
           "year": 2011,
           "date": "2011-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2267,6 +2394,7 @@
           "year": 2011,
           "date": "2011-04-01",
           "venue": "The International Journal of Robotics Research",
+          "type": "article",
           "pdf": "https://infoscience.epfl.ch/bitstreams/ca02ab92-9795-4d20-8ff6-7314fc93411d/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/ca02ab92-9795-4d20-8ff6-7314fc93411d/download"
@@ -2283,6 +2411,7 @@
           "year": 2011,
           "date": "2011-02-08",
           "venue": "The International Journal of Robotics Research",
+          "type": "article",
           "pdf": "https://infoscience.epfl.ch/bitstreams/814cd99a-57be-4fc4-8716-54317f0bf85f/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/814cd99a-57be-4fc4-8716-54317f0bf85f/download"
@@ -2300,6 +2429,7 @@
           "year": 2011,
           "date": "2011-01-01",
           "venue": "CU Scholar (University of Colorado Boulder)",
+          "type": "article",
           "pdf": "https://scholar.colorado.edu/csci_techreports/1008",
           "pdfs": [
             "https://scholar.colorado.edu/csci_techreports/1008"
@@ -2316,6 +2446,7 @@
           "year": 2011,
           "date": "2011-01-01",
           "venue": "CU Scholar (University of Colorado Boulder)",
+          "type": "article",
           "pdf": "https://scholar.colorado.edu/downloads/n009w316w",
           "pdfs": [
             "https://scholar.colorado.edu/downloads/n009w316w"
@@ -2339,6 +2470,7 @@
           "year": 2010,
           "date": "2010-10-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2355,6 +2487,7 @@
           "year": 2010,
           "date": "2010-08-25",
           "venue": "Intelligent Service Robotics",
+          "type": "article",
           "pdf": "http://hdl.handle.net/1721.1/71699",
           "pdfs": [
             "http://hdl.handle.net/1721.1/71699"
@@ -2387,6 +2520,7 @@
           "year": 2010,
           "date": "2010-08-10",
           "venue": "Neural Computing and Applications",
+          "type": "editorial",
           "pdf": "https://link.springer.com/content/pdf/10.1007/s00521-010-0440-2.pdf",
           "pdfs": [
             "https://link.springer.com/content/pdf/10.1007/s00521-010-0440-2.pdf"
@@ -2403,6 +2537,7 @@
           "year": 2010,
           "date": "2010-01-01",
           "venue": "CU Scholar (University of Colorado Boulder)",
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2423,6 +2558,7 @@
           "year": 2009,
           "date": "2009-10-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": "https://dspace.mit.edu/bitstreams/61c3127c-2b02-4010-b31f-6f91fea22ac2/download",
           "pdfs": [
             "https://dspace.mit.edu/bitstreams/61c3127c-2b02-4010-b31f-6f91fea22ac2/download"
@@ -2455,6 +2591,7 @@
           "year": 2009,
           "date": "2009-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": "http://hdl.handle.net/1721.1/53729",
           "pdfs": [
             "http://hdl.handle.net/1721.1/53729"
@@ -2473,6 +2610,7 @@
           "year": 2009,
           "date": "2009-03-01",
           "venue": "IEEE Robotics & Automation Magazine",
+          "type": "article",
           "pdf": "https://infoscience.epfl.ch/bitstreams/059653a9-f0e7-45f6-84d5-ea331555e5dd/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/059653a9-f0e7-45f6-84d5-ea331555e5dd/download"
@@ -2489,6 +2627,7 @@
           "year": 2009,
           "date": "2009-01-01",
           "venue": "International Conference on Robot Communication and Coordination",
+          "type": "conference-paper",
           "pdf": "http://eudl.eu/pdf/10.4108/ICST.ROBOCOMM2009.5863",
           "pdfs": [
             "http://eudl.eu/pdf/10.4108/ICST.ROBOCOMM2009.5863"
@@ -2513,6 +2652,7 @@
           "year": 2008,
           "date": "2008-11-26",
           "venue": "Robotics and Autonomous Systems",
+          "type": "article",
           "pdf": "https://infoscience.epfl.ch/bitstreams/12dd67f6-7563-4f52-88ce-5b6bc2df27c5/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/12dd67f6-7563-4f52-88ce-5b6bc2df27c5/download"
@@ -2530,6 +2670,7 @@
           "year": 2008,
           "date": "2008-11-05",
           "venue": "ACM Conference on Embedded Networked Sensor Systems (SenSys)",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2548,6 +2689,7 @@
           "year": 2008,
           "date": "2008-09-24",
           "venue": "IEEE Control Systems",
+          "type": "book-review",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2561,6 +2703,7 @@
           "year": 2008,
           "date": "2008-09-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": "https://infoscience.epfl.ch/bitstreams/5374f232-6b5b-4217-85c6-00a318218aa6/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/5374f232-6b5b-4217-85c6-00a318218aa6/download"
@@ -2581,6 +2724,7 @@
           "year": 2008,
           "date": "2008-08-12",
           "venue": "Lecture notes in computer science",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2596,6 +2740,7 @@
           "year": 2008,
           "date": "2008-05-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2609,6 +2754,7 @@
           "year": 2008,
           "date": "2008-04-01",
           "venue": "Annals of Mathematics and Artificial Intelligence",
+          "type": "article",
           "pdf": "https://infoscience.epfl.ch/bitstreams/5eab0c05-7bd4-4829-a176-48383c1c2197/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/5eab0c05-7bd4-4829-a176-48383c1c2197/download"
@@ -2626,6 +2772,7 @@
           "year": 2008,
           "date": "2008-01-29",
           "venue": "Springer eBooks",
+          "type": "book-chapter",
           "pdf": "https://infoscience.epfl.ch/bitstreams/37e954b0-e125-443d-8328-fb71635994ed/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/37e954b0-e125-443d-8328-fb71635994ed/download"
@@ -2643,6 +2790,7 @@
           "year": 2008,
           "date": "2008-01-23",
           "venue": "Springer eBooks",
+          "type": "book-chapter",
           "pdf": "https://infoscience.epfl.ch/bitstreams/dcea205e-7b51-4b16-865c-3e38093358c0/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/dcea205e-7b51-4b16-865c-3e38093358c0/download"
@@ -2659,6 +2807,7 @@
           "year": 2008,
           "date": "2008-01-01",
           "venue": null,
+          "type": "article",
           "pdf": null,
           "pdfs": [],
           "authors": [
@@ -2683,6 +2832,7 @@
           "year": 2007,
           "date": "2007-11-15",
           "venue": "Science",
+          "type": "article",
           "pdf": "https://infoscience.epfl.ch/server/api/core/bitstreams/4e4642ba-0dca-4f26-a8d6-af91cafb0bf0/content",
           "pdfs": [
             "https://infoscience.epfl.ch/server/api/core/bitstreams/4e4642ba-0dca-4f26-a8d6-af91cafb0bf0/content"
@@ -2713,6 +2863,7 @@
           "year": 2007,
           "date": "2007-06-09",
           "venue": "Springer eBooks",
+          "type": "book-chapter",
           "pdf": "https://infoscience.epfl.ch/bitstreams/94438260-be8b-496d-9f5d-01b64a098368/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/94438260-be8b-496d-9f5d-01b64a098368/download"
@@ -2729,6 +2880,7 @@
           "year": 2007,
           "date": "2007-04-01",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": "https://infoscience.epfl.ch/bitstreams/2a80427f-1d79-4b73-967b-707265de2c2c/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/2a80427f-1d79-4b73-967b-707265de2c2c/download"
@@ -2745,6 +2897,7 @@
           "year": 2007,
           "date": "2007-01-01",
           "venue": "Infoscience (Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne)",
+          "type": "conference-paper",
           "pdf": "https://infoscience.epfl.ch/record/98726/files/icra07workshop.pdf",
           "pdfs": [
             "https://infoscience.epfl.ch/record/98726/files/icra07workshop.pdf"
@@ -2761,6 +2914,7 @@
           "year": 2007,
           "date": "2007-01-01",
           "venue": "Infoscience (Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne)",
+          "type": "article",
           "pdf": "https://infoscience.epfl.ch/bitstreams/1dd18ff7-51ca-437e-8a39-49fb6680a5c4/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/1dd18ff7-51ca-437e-8a39-49fb6680a5c4/download"
@@ -2783,6 +2937,7 @@
           "year": 2006,
           "date": "2006-10-01",
           "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+          "type": "conference-paper",
           "pdf": "https://infoscience.epfl.ch/bitstreams/fbe027a4-b588-4d93-bcc3-ce50d315f7a0/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/fbe027a4-b588-4d93-bcc3-ce50d315f7a0/download"
@@ -2803,6 +2958,7 @@
           "year": 2006,
           "date": "2006-03-09",
           "venue": "Springer tracts in advanced robotics",
+          "type": "book-chapter",
           "pdf": "https://infoscience.epfl.ch/bitstreams/571d7c7a-51a6-42f5-9a84-b3dbae06ebb3/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/571d7c7a-51a6-42f5-9a84-b3dbae06ebb3/download"
@@ -2819,6 +2975,7 @@
           "year": 2006,
           "date": "2006-01-18",
           "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
           "pdf": "https://infoscience.epfl.ch/bitstreams/b9ea57aa-e9cc-45a4-8835-c12bc40e1502/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/b9ea57aa-e9cc-45a4-8835-c12bc40e1502/download"
@@ -2835,6 +2992,7 @@
           "year": 2006,
           "date": "2006-01-01",
           "venue": "IFAC Proceedings Volumes",
+          "type": "conference-paper",
           "pdf": "https://infoscience.epfl.ch/bitstreams/2a0615d9-cb9a-4310-b4d9-9285745c461e/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/2a0615d9-cb9a-4310-b4d9-9285745c461e/download"
@@ -2851,6 +3009,7 @@
           "year": 2006,
           "date": "2006-01-01",
           "venue": "Infoscience (Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne)",
+          "type": "conference-paper",
           "pdf": "https://infoscience.epfl.ch/bitstreams/1b3dd7c8-239e-4c3e-b529-2d5eda880379/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/1b3dd7c8-239e-4c3e-b529-2d5eda880379/download"
@@ -2875,6 +3034,7 @@
           "year": 2002,
           "date": "2002-01-01",
           "venue": "Lund University Publications Student Papers (Lund University)",
+          "type": "dissertation",
           "pdf": "https://lup.lub.lu.se/student-papers/record/8848179/file/8859472.pdf",
           "pdfs": [
             "https://lup.lub.lu.se/student-papers/record/8848179/file/8859472.pdf"

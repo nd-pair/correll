@@ -62,7 +62,7 @@ def works_for(aid):
     while cursor:
         q = urllib.parse.urlencode({
             "filter": f"author.id:{aid}",
-            "select": ("id,title,publication_year,publication_date,primary_location,"
+            "select": ("id,title,type,publication_year,publication_date,primary_location,"
                        "best_oa_location,locations,open_access,authorships,doi,"
                        "abstract_inverted_index"),
             "per-page": 200, "cursor": cursor, "mailto": MAILTO})
@@ -89,6 +89,7 @@ def main():
                 "title": (w.get("title") or "(untitled)").strip(),
                 "year": w.get("publication_year"), "date": w.get("publication_date"),
                 "venue": src.get("display_name") if src else None,
+                "type": w.get("type"),   # OpenAlex's own: article, book-chapter, dataset...
                 "pdf": (pick_pdfs(w) or [None])[0], "pdfs": pick_pdfs(w),
                 "abstract": reconstruct_abstract(w.get("abstract_inverted_index")),
                 "authors": [ (a.get("author") or {}).get("display_name") for a in w.get("authorships", [])
