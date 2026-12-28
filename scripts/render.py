@@ -449,11 +449,85 @@ def identity_jsonld():
     JSON-LD is valid anywhere in the document.
     """
     graph = load("identity.json")
-    if not graph:
-        return ""
+    return _jsonld(graph, indent=2) if graph else ""
+
+
+def _jsonld(graph, indent=None):
     # "</" is escaped so no string in the data can close the script element early.
-    body = json.dumps(graph, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    body = json.dumps(graph, ensure_ascii=False, indent=indent,
+                      separators=None if indent else (",", ":")).replace("</", "<\\/")
     return '    <script type="application/ld+json">\n%s\n    </script>' % body
+
+
+# OpenAlex work type -> schema.org type. Anything unlisted is a ScholarlyArticle,
+# which is what the list overwhelmingly holds.
+_SCHEMA_TYPE = {
+    "book": "Book", "book-chapter": "Chapter", "dissertation": "Thesis",
+    "dataset": "Dataset", "report": "Report", "other": "CreativeWork",
+}
+_PDF = re.compile(r"\.pdf($|[?#])|/pdf/", re.I)
+
+
+def _pub_node(w, person_id, mark=re.compile(r"correll", re.I)):
+    """One publication as schema.org. The DOI is its @id, so the same paper
+    described anywhere else resolves to the same node."""
+    doi, oid = w.get("doi"), w.get("id")
+    node = {"@type": _SCHEMA_TYPE.get(w.get("type"), "ScholarlyArticle")}
+    if doi or oid:
+        node["@id"] = node["url"] = doi or oid
+    node["name"] = w.get("title")
+    # The PI is a reference to the Person the home page describes, picked out by
+    # the same rule that sets his name in bold in the visible list.
+    authors = [{"@id": person_id} if person_id and mark.search(n)
+               else {"@type": "Person", "name": n} for n in w.get("authors") or []]
+    if authors:
+        node["author"] = authors
+    if w.get("date") or w.get("year"):
+        node["datePublished"] = w.get("date") or str(w["year"])
+    if w.get("venue"):
+        node["isPartOf"] = {"@type": "CreativeWork", "name": w["venue"]}
+    if doi:
+        node["identifier"] = {"@type": "PropertyValue", "propertyID": "DOI",
+                              "value": doi.split("doi.org/", 1)[-1]}
+        if oid:
+            node["sameAs"] = oid
+    # Only a url that is plainly a PDF; an open-access landing page is not an encoding.
+    pdf = w.get("pdf")
+    if pdf and _PDF.search(pdf):
+        node["encoding"] = {"@type": "MediaObject", "contentUrl": pdf,
+                            "encodingFormat": "application/pdf"}
+    return node
+
+
+def publications_jsonld():
+    """Every publication on the page as schema.org JSON-LD, from the same
+    data/publications.json the visible list is rendered from, so the two cannot
+    drift. Compact rather than indented: it is 160 records on a page with a
+    performance budget, and nobody reads it by eye."""
+    pubs = load("publications.json") or {}
+    works = [w for g in pubs.get("years", []) for w in g.get("items", [])]
+    if not works:
+        return ""
+    with open(os.path.join(ROOT, "site.json"), encoding="utf-8") as fh:
+        base = json.load(fh)["base"]
+    nodes = {n.get("@type"): n for n in (load("identity.json") or {}).get("@graph", [])}
+    person, website = nodes.get("Person"), nodes.get("WebSite")
+    person_id = person.get("@id") if person else None
+
+    page = {"@type": "CollectionPage", "@id": base + "publications.html",
+            "url": base + "publications.html", "name": "Publications"}
+    if website:
+        page["isPartOf"] = {"@id": website["@id"]}
+    if person_id:
+        page["about"] = {"@id": person_id}
+    page["mainEntity"] = {"@type": "ItemList", "numberOfItems": len(works),
+                          "itemListElement": [_pub_node(w, person_id) for w in works]}
+    graph = [page]
+    if person:
+        # Enough of the Person for this page to stand alone; the home page has the rest.
+        graph.append({k: person[k] for k in ("@type", "@id", "name", "url", "sameAs")
+                      if k in person})
+    return _jsonld({"@context": "https://schema.org", "@graph": graph})
 
 
 TOKENS = {
@@ -469,6 +543,7 @@ TOKENS = {
     "ART_INTRO": art_intro,
     "ART_WORKS": art_works,
     "IDENTITY_JSONLD": identity_jsonld,
+    "PUBLICATIONS_JSONLD": publications_jsonld,
 }
 
 
