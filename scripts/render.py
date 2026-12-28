@@ -440,6 +440,22 @@ def art_works():
     return "\n".join(out)
 
 
+def identity_jsonld():
+    """schema.org identity for the lab and its PI, from data/identity.json.
+
+    It ties this site to the same person and organisation on ORCID, Wikidata,
+    OpenAlex and the rest through sameAs, so crawlers do not have to guess.
+    Emitted in the page body because the <head> belongs to the shared theme;
+    JSON-LD is valid anywhere in the document.
+    """
+    graph = load("identity.json")
+    if not graph:
+        return ""
+    # "</" is escaped so no string in the data can close the script element early.
+    body = json.dumps(graph, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    return '    <script type="application/ld+json">\n%s\n    </script>' % body
+
+
 TOKENS = {
     "RECENT_PUBLICATIONS": recent_publications,
     "PUBLICATIONS_SUMMARY": publications_summary,
@@ -452,6 +468,7 @@ TOKENS = {
     "VIDEOS": videos,
     "ART_INTRO": art_intro,
     "ART_WORKS": art_works,
+    "IDENTITY_JSONLD": identity_jsonld,
 }
 
 

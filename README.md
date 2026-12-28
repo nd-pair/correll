@@ -56,7 +56,7 @@ and filtering the publication list as you type.
 
 | Page | Source | Data |
 | --- | --- | --- |
-| Home | `pages/index.html` | `data/publications.json`, `data/videos.json` |
+| Home | `pages/index.html` | `data/publications.json`, `data/videos.json`, `data/identity.json` (schema.org JSON-LD) |
 | Publications | `pages/publications.html` | `data/publications.json`, `data/pub_images.json`, `data/pub_figures.json`, `data/pub_teasers.json` |
 | People | `pages/people.html` | `data/people.json` |
 | Teaching | `pages/teaching.html` | `data/teaching.json` |
