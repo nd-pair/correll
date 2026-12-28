@@ -1,12 +1,89 @@
 {
-  "generated": "2026-12-21 15:12 UTC",
+  "generated": "2026-12-28 14:49 UTC",
   "source": "OpenAlex (https://openalex.org)",
-  "total": 160,
+  "total": 164,
   "years": [
     {
       "year": 2026,
-      "count": 14,
+      "count": 18,
       "items": [
+        {
+          "id": "https://openalex.org/W7254834205",
+          "doi": "https://doi.org/10.5281/zenodo.25675597",
+          "title": "What information theory says about the Phaistos Disc, and which finds could make it readable",
+          "year": 2026,
+          "date": "2026-12-27",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+          "type": "preprint",
+          "pdf": "https://doi.org/10.5281/zenodo.25675597",
+          "pdfs": [
+            "https://doi.org/10.5281/zenodo.25675597"
+          ],
+          "authors": [
+            "Nikolaus Correll"
+          ]
+        },
+        {
+          "id": "https://openalex.org/W7254276544",
+          "doi": "https://doi.org/10.48550/arxiv.2612.38820",
+          "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
+          "year": 2026,
+          "date": "2026-12-23",
+          "venue": "arXiv",
+          "type": "preprint",
+          "pdf": "https://arxiv.org/pdf/2612.38820",
+          "pdfs": [
+            "https://arxiv.org/pdf/2612.38820"
+          ],
+          "authors": [
+            "Niraj Pudasaini",
+            "Nikolaus Correll"
+          ]
+        },
+        {
+          "id": "https://openalex.org/W7253927992",
+          "doi": "https://doi.org/10.48550/arxiv.2612.31783",
+          "title": "When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies",
+          "year": 2026,
+          "date": "2026-12-19",
+          "venue": "arXiv",
+          "type": "preprint",
+          "pdf": "https://arxiv.org/pdf/2612.31783",
+          "pdfs": [
+            "https://arxiv.org/pdf/2612.31783"
+          ],
+          "authors": [
+            "Yutong Zhang",
+            "Alessandro Roncone",
+            "Nikolaus Correll"
+          ]
+        },
+        {
+          "id": "https://openalex.org/W7253988914",
+          "doi": "https://doi.org/10.48550/arxiv.2612.32543",
+          "title": "Sense What You Can't See: Learning Whole-Body Representations for Collision-Aware Manipulation",
+          "year": 2026,
+          "date": "2026-12-19",
+          "venue": "arXiv",
+          "type": "preprint",
+          "pdf": "https://arxiv.org/pdf/2612.32543",
+          "pdfs": [
+            "https://arxiv.org/pdf/2612.32543"
+          ],
+          "authors": [
+            "Jay Vakil",
+            "Amine Boubrit",
+            "Artemis Shaw",
+            "Ekshan Raj Verma",
+            "Sayak Ray",
+            "Ava Abderezaei",
+            "Anuj Pasricha",
+            "Carson Kohlbrenner",
+            "Caleb Escobedo",
+            "Nikolaus Correll",
+            "Alessandro Roncone"
+          ]
+        },
         {
           "id": "https://openalex.org/W7252427675",
           "doi": "https://doi.org/10.48550/arxiv.2612.21387",
@@ -575,6 +652,24 @@
           ]
         },
         {
+          "id": "https://openalex.org/W2989914320",
+          "doi": "https://doi.org/10.1007/s10015-022-00763-w",
+          "title": "Augmented reality for human\u2013swarm interaction in a swarm-robotic chemistry simulation",
+          "year": 2022,
+          "date": "2022-05-03",
+          "venue": "Artificial Life and Robotics",
+          "type": "article",
+          "pdf": "https://arxiv.org/pdf/1912.00951",
+          "pdfs": [
+            "https://arxiv.org/pdf/1912.00951"
+          ],
+          "authors": [
+            "Sumeet Batra",
+            "John Klingner",
+            "Nikolaus Correll"
+          ]
+        },
+        {
           "id": "https://openalex.org/W4285268956",
           "doi": "https://doi.org/10.1109/tro.2022.3167438",
           "title": "Electro-Hydraulic Rolling Soft Wheel: Design, Hybrid Dynamic Modeling, and Model Predictive Control",
@@ -590,24 +685,6 @@
             "Sarah Aguasvivas Manzano",
             "Christoph Keplinger",
             "Mark E. Rentschler",
-            "Nikolaus Correll"
-          ]
-        },
-        {
-          "id": "https://openalex.org/W2989914320",
-          "doi": "https://doi.org/10.1007/s10015-022-00763-w",
-          "title": "Augmented reality for human\u2013swarm interaction in a swarm-robotic chemistry simulation",
-          "year": 2022,
-          "date": "2022-05-01",
-          "venue": "Artificial Life and Robotics",
-          "type": "article",
-          "pdf": "https://arxiv.org/pdf/1912.00951",
-          "pdfs": [
-            "https://arxiv.org/pdf/1912.00951"
-          ],
-          "authors": [
-            "Sumeet Batra",
-            "John Klingner",
             "Nikolaus Correll"
           ]
         }
@@ -667,7 +744,7 @@
           "title": "High-Bandwidth Nonlinear Control for Soft Actuators with Recursive Network Models",
           "year": 2021,
           "date": "2021-03-28",
-          "venue": "Springer proceedings in advanced robotics",
+          "venue": "Springer Proceedings in Advanced Robotics",
           "type": "conference-paper",
           "pdf": "https://arxiv.org/pdf/2101.01139",
           "pdfs": [
@@ -692,7 +769,7 @@
           "pdf": "https://eprints.whiterose.ac.uk/id/eprint/172917/1/RAM20_Hackathon%20%284%29.pdf",
           "pdfs": [
             "https://eprints.whiterose.ac.uk/id/eprint/172917/1/RAM20_Hackathon%20%284%29.pdf",
-            "https://hdl.handle.net/2117/343534"
+            "https://upcommons.upc.edu/bitstream/2117/343534/1/Mobile_Manipulation_Hackathon-Moving_into_real_world_applications%281%29.pdf"
           ],
           "authors": [
             "M\u00e1ximo A. Roa",
@@ -857,7 +934,7 @@
           "pdfs": [],
           "authors": [
             "Dana Hughes",
-            "Christoffer Heckman",
+            "Christoffer R. Heckman",
             "Nikolaus Correll"
           ]
         },
@@ -866,12 +943,13 @@
           "doi": "https://doi.org/10.1177/1687814019844643",
           "title": "Multi-modal prosthetic fingertip sensor with proximity, contact, and force localization capabilities",
           "year": 2019,
-          "date": "2019-04-01",
+          "date": "2019-04-22",
           "venue": "Advances in Mechanical Engineering",
           "type": "article",
           "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/1687814019844643",
           "pdfs": [
-            "https://journals.sagepub.com/doi/pdf/10.1177/1687814019844643"
+            "https://journals.sagepub.com/doi/pdf/10.1177/1687814019844643",
+            "https://scholar.colorado.edu/downloads/xd07gt59s"
           ],
           "authors": [
             "Jacob L. Segil",
@@ -907,21 +985,21 @@
           "title": "Distributed Autonomous Robotic Systems: The 14th International Symposium",
           "year": 2019,
           "date": "2019-01-01",
-          "venue": "Springer proceedings in advanced robotics",
+          "venue": "Springer Proceedings in Advanced Robotics",
           "type": "book",
           "pdf": null,
           "pdfs": [],
           "authors": [
             "Nikolaus Correll",
             "Mac Schwager",
-            "Michael Otte"
+            "Michael W. Otte"
           ]
         }
       ]
     },
     {
       "year": 2018,
-      "count": 12,
+      "count": 11,
       "items": [
         {
           "id": "https://openalex.org/W2896451911",
@@ -996,30 +1074,13 @@
           "title": "Manipulation Using the \u201cUtah\u201d Prosthetic Hand: The Role of Stiffness in Manipulation",
           "year": 2018,
           "date": "2018-07-15",
-          "venue": "Communications in computer and information science",
+          "venue": "Communications in Computer and Information Science",
           "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
           "authors": [
             "Radhen Patel",
             "Jacob L. Segil",
-            "Nikolaus Correll"
-          ]
-        },
-        {
-          "id": "https://openalex.org/W2580057948",
-          "doi": "https://doi.org/10.1007/978-3-319-94568-2_9",
-          "title": "Improving Grasp Performance Using In-Hand Proximity and Contact Sensing",
-          "year": 2018,
-          "date": "2018-07-15",
-          "venue": "Communications in computer and information science",
-          "type": "conference-paper",
-          "pdf": null,
-          "pdfs": [],
-          "authors": [
-            "Radhen Patel",
-            "Rebeca Curtis",
-            "Branden Romero",
             "Nikolaus Correll"
           ]
         },
@@ -1047,7 +1108,7 @@
           "title": "Distributed Convolutional Neural Networks for Human Activity Recognition in Wearable Robotics",
           "year": 2018,
           "date": "2018-03-14",
-          "venue": "Springer proceedings in advanced robotics",
+          "venue": "Springer Proceedings in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
@@ -1067,7 +1128,7 @@
           "pdf": null,
           "pdfs": [],
           "authors": [
-            "Michael Otte",
+            "Michael W. Otte",
             "Nikolaus Correll"
           ]
         },
@@ -1127,7 +1188,7 @@
     },
     {
       "year": 2017,
-      "count": 12,
+      "count": 13,
       "items": [
         {
           "id": "https://openalex.org/W2769044080",
@@ -1171,7 +1232,7 @@
           "title": "Fast Sample-Based Planning for Dynamic Systems by Zero-Control Linearization-Based Steering",
           "year": 2017,
           "date": "2017-07-25",
-          "venue": "Springer proceedings in advanced robotics",
+          "venue": "Springer Proceedings in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
@@ -1273,7 +1334,7 @@
           "title": "Improving Grasp Performance Using In-Hand Proximity and Dynamic Tactile Sensing",
           "year": 2017,
           "date": "2017-03-21",
-          "venue": "Springer proceedings in advanced robotics",
+          "venue": "Springer Proceedings in Advanced Robotics",
           "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
@@ -1293,12 +1354,32 @@
           "type": "article",
           "pdf": "https://www.mdpi.com/1424-8220/17/2/219/pdf?version=1485237318",
           "pdfs": [
-            "https://www.mdpi.com/1424-8220/17/2/219/pdf?version=1485237318"
+            "https://www.mdpi.com/1424-8220/17/2/219/pdf?version=1485237318",
+            "https://scholar.colorado.edu/downloads/7m01bm487"
           ],
           "authors": [
             "Dana Hughes",
             "Halley P. Profita",
             "Sarah Radzihovsky",
+            "Nikolaus Correll"
+          ]
+        },
+        {
+          "id": "https://openalex.org/W2950267794",
+          "doi": "https://doi.org/10.48550/arxiv.1701.06071",
+          "title": "Improving grasp performance using in-hand proximity and contact sensing",
+          "year": 2017,
+          "date": "2017-01-21",
+          "venue": "arXiv",
+          "type": "preprint",
+          "pdf": "https://arxiv.org/pdf/1701.06071",
+          "pdfs": [
+            "https://arxiv.org/pdf/1701.06071"
+          ],
+          "authors": [
+            "Radhen Patel",
+            "Rebecca Cox",
+            "Branden Romero",
             "Nikolaus Correll"
           ]
         },
@@ -1394,7 +1475,8 @@
           "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0162768&type=printable",
           "pdfs": [
             "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0162768&type=printable",
-            "https://www.biorxiv.org/content/biorxiv/early/2016/06/28/061010.full.pdf"
+            "https://www.biorxiv.org/content/biorxiv/early/2016/06/28/061010.full.pdf",
+            "https://scholar.colorado.edu/downloads/fj236271k"
           ],
           "authors": [
             "Helen F. McCreery",
@@ -1409,7 +1491,7 @@
           "title": "Simulating Chemical Reactions Using a Swarm of Miniature Robots",
           "year": 2016,
           "date": "2016-08-10",
-          "venue": "Lecture notes in computer science",
+          "venue": "Lecture Notes in Computer Science",
           "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
@@ -1493,7 +1575,7 @@
           "title": "A Response Threshold Sigmoid Function Model for Swarm Robot Collaboration",
           "year": 2016,
           "date": "2016-01-15",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
@@ -1532,7 +1614,7 @@
           "title": "Shape Change Through Programmable Stiffness",
           "year": 2015,
           "date": "2015-11-13",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
@@ -1547,7 +1629,7 @@
           "title": "Robotic Manipulation for Identification of Flexible Objects",
           "year": 2015,
           "date": "2015-11-13",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
@@ -1563,7 +1645,7 @@
           "title": "Precise Assembly of 3D Truss Structures Using EKF-Based Error Prediction and Correction",
           "year": 2015,
           "date": "2015-11-13",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
@@ -1846,7 +1928,7 @@
             "https://ojs.aaai.org/index.php/ICAPS/article/download/13660/13509"
           ],
           "authors": [
-            "Michael Otte",
+            "Michael W. Otte",
             "Nikolaus Correll"
           ]
         },
@@ -1954,8 +2036,10 @@
           "date": "2014-02-16",
           "venue": "International Conference on Tangible, Embedded, and Embodied Interaction (TEI)",
           "type": "conference-paper",
-          "pdf": null,
-          "pdfs": [],
+          "pdf": "https://dl.acm.org/doi/pdf/10.1145/2540930.2540967",
+          "pdfs": [
+            "https://dl.acm.org/doi/pdf/10.1145/2540930.2540967"
+          ],
           "authors": [
             "Nicholas Farrow",
             "Naren Sivagnanadasan",
@@ -1985,8 +2069,10 @@
           "date": "2014-01-01",
           "venue": "ACM Symposium on User Interface Software and Technology (UIST)",
           "type": "conference-paper",
-          "pdf": null,
-          "pdfs": [],
+          "pdf": "https://dl.acm.org/doi/pdf/10.1145/2658779.2659110",
+          "pdfs": [
+            "https://dl.acm.org/doi/pdf/10.1145/2658779.2659110"
+          ],
           "authors": [
             "Jeeeun Kim",
             "Mike Kasper",
@@ -2020,7 +2106,7 @@
           "title": "Object Transportation by Granular Convection Using Swarm Robots",
           "year": 2014,
           "date": "2014-01-01",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
@@ -2036,7 +2122,7 @@
           "title": "A One-Hour Curriculum to Engage Middle School Students in Robotics and Computer Science Using Cubelets",
           "year": 2014,
           "date": "2014-01-01",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
@@ -2079,7 +2165,7 @@
           "pdf": null,
           "pdfs": [],
           "authors": [
-            "Michael Otte",
+            "Michael W. Otte",
             "Nikolaus Correll",
             "Emilio Frazzoli"
           ]
@@ -2090,7 +2176,7 @@
           "title": "Soft Autonomous Materials\u2014Using Active Elasticity and Embedded Distributed Computation",
           "year": 2013,
           "date": "2013-08-20",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": "https://hdl.handle.net/1721.1/137188",
           "pdfs": [
@@ -2110,12 +2196,12 @@
           "title": "Any-Com Multi-robot Path-Planning with Dynamic Teams: Multi-robot Coordination under Communication Constraints",
           "year": 2013,
           "date": "2013-08-20",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
-            "Michael Otte",
+            "Michael W. Otte",
             "Nikolaus Correll"
           ]
         },
@@ -2177,8 +2263,10 @@
           "date": "2013-02-10",
           "venue": "International Conference on Tangible, Embedded, and Embodied Interaction (TEI)",
           "type": "conference-paper",
-          "pdf": null,
-          "pdfs": [],
+          "pdf": "https://dl.acm.org/doi/pdf/10.1145/2460625.2460718",
+          "pdfs": [
+            "https://dl.acm.org/doi/pdf/10.1145/2460625.2460718"
+          ],
           "authors": [
             "Nikolaus Correll",
             "Nicholas Farrow",
@@ -2196,7 +2284,7 @@
           "pdf": null,
           "pdfs": [],
           "authors": [
-            "Michael Otte",
+            "Michael W. Otte",
             "Nikolaus Correll"
           ]
         },
@@ -2301,7 +2389,7 @@
           "title": "Distributed Autonomous Robotic Systems: The 10th International Symposium",
           "year": 2012,
           "date": "2012-09-05",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book",
           "pdf": "https://d-nb.info/102454866X/04",
           "pdfs": [
@@ -2324,12 +2412,12 @@
           "title": "Any-Com Multi-robot Path-Planning: Maximizing Collaboration for Variable Bandwidth",
           "year": 2012,
           "date": "2012-09-05",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": null,
           "pdfs": [],
           "authors": [
-            "Michael Otte",
+            "Michael W. Otte",
             "Nikolaus Correll"
           ]
         },
@@ -2339,7 +2427,7 @@
           "title": "Bloom Filter-Based Ad Hoc Multicast Communication in Cyber-Physical Systems and Computational Materials",
           "year": 2012,
           "date": "2012-01-01",
-          "venue": "Lecture notes in computer science",
+          "venue": "Lecture Notes in Computer Science",
           "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
@@ -2392,7 +2480,7 @@
           "doi": "https://doi.org/10.1177/0278364911403017",
           "title": "Modeling and designing self-organized aggregation in a swarm of miniature robots",
           "year": 2011,
-          "date": "2011-04-01",
+          "date": "2011-04-13",
           "venue": "The International Journal of Robotics Research",
           "type": "article",
           "pdf": "https://infoscience.epfl.ch/bitstreams/ca02ab92-9795-4d20-8ff6-7314fc93411d/download",
@@ -2435,7 +2523,7 @@
             "https://scholar.colorado.edu/csci_techreports/1008"
           ],
           "authors": [
-            "Michael Otte",
+            "Michael W. Otte",
             "Nikolaus Correll"
           ]
         },
@@ -2476,7 +2564,7 @@
           "authors": [
             "Daniel J. Sutton",
             "Peter T. Klein",
-            "Michael Otte",
+            "Michael W. Otte",
             "Nikolaus Correll"
           ]
         },
@@ -2723,7 +2811,7 @@
           "title": "Social Control of Herd Animals by Integration of Artificially Controlled Congeners",
           "year": 2008,
           "date": "2008-08-12",
-          "venue": "Lecture notes in computer science",
+          "venue": "Lecture Notes in Computer Science",
           "type": "conference-paper",
           "pdf": null,
           "pdfs": [],
@@ -2928,7 +3016,7 @@
     },
     {
       "year": 2006,
-      "count": 5,
+      "count": 4,
       "items": [
         {
           "id": "https://openalex.org/W2143128937",
@@ -2957,28 +3045,11 @@
           "title": "Collective Inspection of Regular Structures using a Swarm of Miniature Robots",
           "year": 2006,
           "date": "2006-03-09",
-          "venue": "Springer tracts in advanced robotics",
+          "venue": "Springer Tracts in Advanced Robotics",
           "type": "book-chapter",
           "pdf": "https://infoscience.epfl.ch/bitstreams/571d7c7a-51a6-42f5-9a84-b3dbae06ebb3/download",
           "pdfs": [
             "https://infoscience.epfl.ch/bitstreams/571d7c7a-51a6-42f5-9a84-b3dbae06ebb3/download"
-          ],
-          "authors": [
-            "Nikolaus Correll",
-            "Alcherio Martinoli"
-          ]
-        },
-        {
-          "id": "https://openalex.org/W2144512373",
-          "doi": "https://doi.org/10.1109/robot.2005.1570484",
-          "title": "Modeling and Analysis of Beaconless and Beacon-Based Policies for a Swarm-Intelligent Inspection System",
-          "year": 2006,
-          "date": "2006-01-18",
-          "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
-          "type": "conference-paper",
-          "pdf": "https://infoscience.epfl.ch/bitstreams/b9ea57aa-e9cc-45a4-8835-c12bc40e1502/download",
-          "pdfs": [
-            "https://infoscience.epfl.ch/bitstreams/b9ea57aa-e9cc-45a4-8835-c12bc40e1502/download"
           ],
           "authors": [
             "Nikolaus Correll",
@@ -3018,6 +3089,29 @@
             "Nikolaus Correll",
             "Christopher M. Cianci",
             "Xavier Raemy",
+            "Alcherio Martinoli"
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "items": [
+        {
+          "id": "https://openalex.org/W2144512373",
+          "doi": "https://doi.org/10.1109/robot.2005.1570484",
+          "title": "Modeling and Analysis of Beaconless and Beacon-Based Policies for a Swarm-Intelligent Inspection System",
+          "year": 2005,
+          "date": "2005-01-01",
+          "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+          "type": "conference-paper",
+          "pdf": "https://infoscience.epfl.ch/bitstreams/b9ea57aa-e9cc-45a4-8835-c12bc40e1502/download",
+          "pdfs": [
+            "https://infoscience.epfl.ch/bitstreams/b9ea57aa-e9cc-45a4-8835-c12bc40e1502/download"
+          ],
+          "authors": [
+            "Nikolaus Correll",
             "Alcherio Martinoli"
           ]
         }
