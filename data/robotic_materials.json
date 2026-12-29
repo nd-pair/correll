@@ -32,7 +32,8 @@
         {"doi": "10.1177/0021998314525982", "note": "A composite whose elements each heat and soften on command, so the whole can take different shapes."},
         {"doi": "10.1016/j.protcy.2016.08.002", "note": "Lets the segments of a beam work out together how to bend into a target shape."},
         {"doi": "10.1089/soro.2017.0147", "note": "Brings the variable-stiffness composite and the distributed algorithm together in one shape-changing material."},
-        {"doi": "10.1177/00219983221129691", "note": "Runs predictive control on microcontrollers placed beside the sensors and actuators."}
+        {"doi": "10.1177/00219983221129691", "note": "Runs predictive control on microcontrollers placed beside the sensors and actuators."},
+        {"doi": "10.1038/s41467-023-39842-2", "note": "A soft surface of 100 cells, each with its own actuation, sensing and control circuitry, that changes shape at high speed."}
       ]
     },
     {
