@@ -57,7 +57,7 @@ and filtering the publication list as you type.
 | Page | Source | Data |
 | --- | --- | --- |
 | Home | `pages/index.html` | `data/publications.json`, `data/videos.json`, `data/identity.json` (schema.org JSON-LD) |
-| Publications | `pages/publications.html` | `data/publications.json`, `data/pub_images.json`, `data/pub_figures.json`, `data/pub_teasers.json`; per-paper schema.org JSON-LD from `data/publications.json` and `data/identity.json` |
+| Publications | `pages/publications.html` | `data/publications.json`, `data/publications_manual.json` (works OpenAlex does not index, kept by hand), `data/pub_images.json`, `data/pub_figures.json`, `data/pub_teasers.json`; per-paper schema.org JSON-LD from the same records and `data/identity.json` |
 | People | `pages/people.html` | `data/people.json` |
 | Teaching | `pages/teaching.html` | `data/teaching.json` |
 | Art | `pages/art.html` | `data/art.json` |

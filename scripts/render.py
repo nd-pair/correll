@@ -74,6 +74,31 @@ def img_tag(rel, alt="", cls=None, lazy=True, extra=""):
 # publications
 # --------------------------------------------------------------------------- #
 
+def _publications():
+    """data/publications.json plus the hand-kept data/publications_manual.json.
+
+    pull_pubs.py rewrites publications.json from OpenAlex on every refresh, so a work
+    OpenAlex does not index (the textbook) cannot live there. Merging here keeps the
+    list, the counts and the JSON-LD in step. A hand-kept entry steps aside once
+    OpenAlex lists the same title.
+    """
+    pubs = load("publications.json") or {}
+    years = [dict(g, items=list(g.get("items", []))) for g in pubs.get("years", [])]
+    known = {norm(w.get("title")) for g in years for w in g["items"]}
+    for w in (load("publications_manual.json") or {}).get("items", []):
+        if norm(w["title"]) in known:
+            continue
+        group = next((g for g in years if g.get("year") == w["year"]), None)
+        if group is None:
+            group = {"year": w["year"], "items": []}
+            years.append(group)
+            years.sort(key=lambda g: (g.get("year") is None, -(g.get("year") or 0)))
+        group["items"].insert(0, w)
+    for g in years:
+        g["count"] = len(g["items"])
+    return dict(pubs, years=years, total=sum(g["count"] for g in years))
+
+
 def _pub_images():
     figs = (load("pub_figures.json") or {}).get("images", {})
     curated = (load("pub_images.json") or {}).get("images", {})
@@ -146,7 +171,7 @@ def _pub_card(w, images, teasers, first_pages, heading="h3"):
 
 
 def recent_publications(count=4):
-    pubs = load("publications.json") or {"years": []}
+    pubs = _publications()
     images, teasers = _pub_images(), (load("pub_teasers.json") or {}).get("teasers", {})
     first_pages = _first_pages()
     flat = [it for g in pubs.get("years", []) for it in g.get("items", [])][:count]
@@ -180,7 +205,7 @@ _SOURCE = re.compile(r"^\s*(.+?)\s*\((https?://[^)]+)\)\s*$")
 
 
 def publications_summary():
-    pubs = load("publications.json") or {}
+    pubs = _publications()
     years = [g for g in pubs.get("years", []) if g.get("year")]
     source = pubs.get("source") or "OpenAlex"
     m = _SOURCE.match(source)
@@ -191,14 +216,14 @@ def publications_summary():
 
 
 def publications_anchors():
-    pubs = load("publications.json") or {"years": []}
+    pubs = _publications()
     items = ['<li><a href="#y%s">%s</a></li>' % (g["year"], g["year"])
              for g in pubs.get("years", []) if g.get("year")]
     return "\n      ".join(items)
 
 
 def publications_list():
-    pubs = load("publications.json") or {"years": []}
+    pubs = _publications()
     images, teasers = _pub_images(), (load("pub_teasers.json") or {}).get("teasers", {})
     first_pages = _first_pages()
     out = []
@@ -484,7 +509,12 @@ def _pub_node(w, person_id, mark=re.compile(r"correll", re.I)):
         node["author"] = authors
     if w.get("date") or w.get("year"):
         node["datePublished"] = w.get("date") or str(w["year"])
-    if w.get("venue"):
+    if w.get("isbn"):
+        # A whole book: the venue is its publisher, not something it is part of.
+        node["isbn"] = w["isbn"]
+        if w.get("venue"):
+            node["publisher"] = {"@type": "Organization", "name": w["venue"]}
+    elif w.get("venue"):
         node["isPartOf"] = {"@type": "CreativeWork", "name": w["venue"]}
     if doi:
         node["identifier"] = {"@type": "PropertyValue", "propertyID": "DOI",
@@ -501,10 +531,10 @@ def _pub_node(w, person_id, mark=re.compile(r"correll", re.I)):
 
 def publications_jsonld():
     """Every publication on the page as schema.org JSON-LD, from the same
-    data/publications.json the visible list is rendered from, so the two cannot
-    drift. Compact rather than indented: it is 160 records on a page with a
-    performance budget, and nobody reads it by eye."""
-    pubs = load("publications.json") or {}
+    records the visible list is rendered from, so the two cannot drift. Compact
+    rather than indented: it is 160 records on a page with a performance budget,
+    and nobody reads it by eye."""
+    pubs = _publications()
     works = [w for g in pubs.get("years", []) for w in g.get("items", [])]
     if not works:
         return ""
