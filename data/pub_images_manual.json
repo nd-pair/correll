@@ -1,6 +1,7 @@
 {
   "note": "Thumbnails added by hand, keyed the same way as pub_images.json. This file exists because pull_pub_images.py rewrites pub_images.json wholesale from the Colorado lab site on every refresh; anything added there by hand is gone on the next run. Nothing writes this file, so entries here survive. They win over both the scrape and the auto-extracted figures. \"alt\" describes each picture; without an entry the alt text falls back to \"Figure from the paper\".",
   "images": {
+    "a multifunctional soft robotic shape display with high speed actuation sensing and control": "assets/pubs/soft-shape-display.webp",
     "a robotic skin for collision avoidance and affective touch recognition": "assets/pubs/robotic-skin-baxter-arm.webp",
     "materials that make robots smart": "assets/pubs/robotic-materials-beam.webp",
     "wireless robotic materials": "assets/pubs/robotic-materials-facade.webp",
@@ -24,6 +25,7 @@
     "a soft pneumatic actuator that can sense grasp and touch": "assets/pubs/soft-pneumatic-actuator.webp"
   },
   "alt": {
+    "a multifunctional soft robotic shape display with high speed actuation sensing and control": "Square black soft surface in a frame: a finger presses one corner while the surface tilts a flask of liquid and rolls a green ball",
     "materials that make robots smart": "A long green beam clamped to a table, with small lights glowing inside it: a beam that can change its own shape",
     "wireless robotic materials": "Wall of translucent hexagonal bricks in the lab, one lit blue, with two opened bricks in front showing their electronics",
     "robotic materials": "Participants seated around a U-shaped table at the April 2018 Robotic Materials workshop in Washington, DC",
