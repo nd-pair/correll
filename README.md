@@ -58,6 +58,7 @@ and filtering the publication list as you type.
 | --- | --- | --- |
 | Home | `pages/index.html` | `data/publications.json`, `data/videos.json`, `data/identity.json` (schema.org JSON-LD) |
 | Publications | `pages/publications.html` | `data/publications.json`, `data/publications_manual.json` (works OpenAlex does not index, kept by hand), `data/pub_images.json`, `data/pub_figures.json`, `data/pub_teasers.json`; per-paper schema.org JSON-LD from the same records and `data/identity.json` |
+| Robotic materials | `pages/robotic-materials.html` | `data/robotic_materials.json` (definition and paper notes, kept by hand), `data/publications.json`; reached from the home page card, not the primary navigation |
 | People | `pages/people.html` | `data/people.json` |
 | Teaching | `pages/teaching.html` | `data/teaching.json` |
 | Art | `pages/art.html` | `data/art.json` |

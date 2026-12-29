@@ -1,0 +1,47 @@
+{
+  "note": "Content for pages/robotic-materials.html, kept by hand. Titles, authors, venues and links come from the publication list by DOI, so only the DOI and a one-sentence note live here.",
+  "definition": "Robotic materials are composite materials that integrate sensing, actuation, computation and communication so tightly that the material itself can sense its surroundings and change its shape, stiffness or appearance under program control.",
+  "same_as": [
+    "https://www.wikidata.org/entity/Q25062385",
+    "https://en.wikipedia.org/wiki/Robotic_materials"
+  ],
+  "defined_in": "10.1126/science.1261689",
+  "related": [
+    "10.1109/greencom.2012.74",
+    "10.1145/2460625.2460718",
+    "10.1109/mc.2005.198",
+    "10.1145/332833.332842",
+    "10.1016/j.ics.2005.12.080",
+    "10.1038/natrevmats.2017.66"
+  ],
+  "groups": [
+    {
+      "title": "Start here",
+      "papers": [
+        {"doi": "10.1126/science.1261689", "note": "The review that sets out the field: what embedding computation in composites makes possible, and why it is hard."},
+        {"doi": "10.1177/0278364919856099", "note": "Argues that embodied artificial intelligence is a materials problem as well as a computational one."},
+        {"doi": "10.1145/3131672.3131702", "note": "Lays out the wireless networking and power problems, and an early working definition."},
+        {"doi": "10.48550/arxiv.1903.10480", "note": "Report of the 2018 Computing Community Consortium workshop, with recommendations for research funding."}
+      ]
+    },
+    {
+      "title": "Materials that change shape and stiffness",
+      "papers": [
+        {"doi": "10.1007/978-3-642-28572-1_16", "note": "Soft, air-driven cells with embedded sensing and computation that change shape and move as one body."},
+        {"doi": "10.1177/0021998314525982", "note": "A composite whose elements each heat and soften on command, so the whole can take different shapes."},
+        {"doi": "10.1016/j.protcy.2016.08.002", "note": "Lets the segments of a beam work out together how to bend into a target shape."},
+        {"doi": "10.1089/soro.2017.0147", "note": "Brings the variable-stiffness composite and the distributed algorithm together in one shape-changing material."},
+        {"doi": "10.1177/00219983221129691", "note": "Runs predictive control on microcontrollers placed beside the sensors and actuators."}
+      ]
+    },
+    {
+      "title": "Skins and structures that sense",
+      "papers": [
+        {"doi": "10.1088/1748-3190/10/5/055002", "note": "A rubber skin whose networked nodes recognise a texture and work out where it is touching."},
+        {"doi": "10.1109/lra.2018.2799743", "note": "A skin patch that detects approaching obstacles and recognises gestures of social touch."},
+        {"doi": "10.1016/j.promfg.2018.06.021", "note": "A composite that locates an impact on itself, using sensors that compute and communicate wirelessly."},
+        {"doi": "10.1007/s10514-018-9717-6", "note": "A swarm of small robots that matches the patterns around it, as a model for camouflage in a material."}
+      ]
+    }
+  ]
+}
