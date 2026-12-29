@@ -124,6 +124,9 @@ def _first_pages():
 
 def _pub_alt(key, title, first_pages):
     """Describe what the thumbnail actually is, in terms of the paper beside it."""
+    by_hand = (load("pub_images_manual.json") or {}).get("alt", {}).get(key)
+    if by_hand:
+        return by_hand
     kind = "First page of" if key in first_pages else "Figure from"
     return "%s the paper \u201c%s\u201d" % (kind, title or "this publication")
 
