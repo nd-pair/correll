@@ -1,0 +1,97 @@
+name: Update topic pages
+# Every two months, asks Claude which of the lab's new papers belong on the Robotic
+# materials, Robotic manipulation and Full-stack humanoids pages, and adds them.
+# It works from the publication list the weekly refresh keeps in data/.
+on:
+  schedule:
+    - cron: "41 7 1 */2 *"   # the 1st of January, March, May, July, September, November
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Offer Claude every paper not on a page and print its answer, but change nothing"
+        type: boolean
+        default: false
+permissions:
+  contents: write   # commit the updated lists
+  issues: write     # tell the lab what was added
+  actions: write    # start deploy.yml (a GITHUB_TOKEN push does not trigger it)
+concurrency:
+  group: topics
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # a shallow clone cannot rebase onto the updated branch
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install pillow anthropic
+
+      # Fails the run, which GitHub emails about, when the key is missing, expired or
+      # out of credit. A silent skip is how the weekly teasers went months without one.
+      - name: Test the Claude key
+        run: python3 scripts/update_topics.py --check-key
+
+      - name: Preview
+        if: inputs.preview
+        run: python3 scripts/update_topics.py --preview
+
+      - name: Update the lists
+        if: ${{ !inputs.preview }}
+        run: python3 scripts/update_topics.py --report "$RUNNER_TEMP/report.md"
+
+      - name: Rebuild the pages
+        if: ${{ !inputs.preview }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/fetch_theme.sh && python3 scripts/build_site.py
+
+      - name: Commit and push
+        id: push
+        if: ${{ !inputs.preview }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data *.html sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git diff --cached --quiet -- '*.html' || echo "pages=true" >> "$GITHUB_OUTPUT"
+          git commit -m "Update topic pages with new papers"
+          for attempt in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            if ! git rebase "origin/$GITHUB_REF_NAME"; then
+              git rebase --abort || true
+              echo "::error::The update conflicts with $GITHUB_REF_NAME. Re-run this workflow."
+              exit 1
+            fi
+            python3 scripts/build_site.py
+            git add data *.html sitemap.xml
+            git diff --cached --quiet || git commit --amend --no-edit
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt); someone pushed while we ran, so retrying"
+            sleep 5
+          done
+          echo "::error::Could not push the update after three attempts."
+          exit 1
+
+      # deploy.yml runs the blocking accessibility check before anything goes live.
+      - name: Check and deploy
+        if: steps.push.outputs.pages == 'true'
+        run: gh workflow run deploy.yml --ref "$GITHUB_REF_NAME"
+
+      - name: Tell the lab what changed
+        if: ${{ !inputs.preview }}
+        run: |
+          [ -s "$RUNNER_TEMP/report.md" ] || exit 0
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+          gh issue create --title "Topic pages: update of $(date -u +%F)" --body-file "$RUNNER_TEMP/report.md"
