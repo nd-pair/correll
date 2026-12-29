@@ -11,6 +11,7 @@ import html
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -560,6 +561,77 @@ def publications_jsonld():
     return _jsonld({"@context": "https://schema.org", "@graph": graph})
 
 
+# --------------------------------------------------------------------------- #
+# robotic materials
+# --------------------------------------------------------------------------- #
+
+def _doi(w):
+    return (w.get("doi") or "").split("doi.org/", 1)[-1].lower()
+
+
+def _robotic_materials():
+    """data/robotic_materials.json with each DOI resolved to its publication."""
+    data = load("robotic_materials.json") or {}
+    works = {_doi(w): w for g in _publications()["years"] for w in g["items"] if w.get("doi")}
+    groups = []
+    for g in data.get("groups", []):
+        found = []
+        for p in g["papers"]:
+            w = works.get(p["doi"].lower())
+            if w:
+                found.append((w, p["note"]))
+            else:
+                # Say so rather than fail: a refresh must not break on one lost record.
+                print("robotic_materials.json: %s is not in the publication list" % p["doi"],
+                      file=sys.stderr)
+        groups.append((g["title"], found))
+    return data, groups
+
+
+def robotic_materials_definition():
+    return esc((load("robotic_materials.json") or {}).get("definition", ""))
+
+
+def robotic_materials_papers():
+    images, first_pages = _pub_images(), _first_pages()
+    out = []
+    for title, papers in _robotic_materials()[1]:
+        cards = "\n".join(_pub_card(w, images, {norm(w["title"]): note}, first_pages)
+                          for w, note in papers)
+        out.append(
+            '<section class="section">\n'
+            '  <h2 class="section-title section-title--sm">%s</h2>\n'
+            '  <ul class="list--unstyled pub-list">\n%s\n  </ul>\n'
+            '</section>' % (esc(title), cards))
+    return "\n".join(out)
+
+
+def robotic_materials_jsonld():
+    """The page as schema.org: a DefinedTerm tied to its Wikidata item, the paper
+    that defined it, and the works the page lists."""
+    data, groups = _robotic_materials()
+    if not data:
+        return ""
+    with open(os.path.join(ROOT, "site.json"), encoding="utf-8") as fh:
+        url = json.load(fh)["base"] + "robotic-materials.html"
+    nodes = {n.get("@type"): n for n in (load("identity.json") or {}).get("@graph", [])}
+    ref = lambda t: {"@id": nodes[t]["@id"]}
+    person_id = nodes["Person"]["@id"]
+    papers = [_pub_node(w, person_id) for _, found in groups for w, _ in found]
+    defined_in = "https://doi.org/" + data["defined_in"]
+    page = {"@type": "WebPage", "@id": url, "url": url, "name": "Robotic materials",
+            "isPartOf": ref("WebSite"), "author": ref("ResearchOrganization"),
+            "publisher": ref("ResearchOrganization"), "mainEntity": {"@id": url + "#term"},
+            "citation": [{"@id": n["@id"]} for n in papers]
+            + [{"@id": "https://doi.org/" + d} for d in data.get("related", [])]}
+    term = {"@type": "DefinedTerm", "@id": url + "#term", "name": "Robotic materials",
+            "description": data["definition"], "url": url, "sameAs": data["same_as"],
+            "subjectOf": {"@id": defined_in}}
+    person = {k: nodes["Person"][k] for k in ("@type", "@id", "name", "url", "sameAs")
+              if k in nodes["Person"]}
+    return _jsonld({"@context": "https://schema.org", "@graph": [page, term, person] + papers})
+
+
 TOKENS = {
     "RECENT_PUBLICATIONS": recent_publications,
     "PUBLICATIONS_SUMMARY": publications_summary,
@@ -574,6 +646,9 @@ TOKENS = {
     "ART_WORKS": art_works,
     "IDENTITY_JSONLD": identity_jsonld,
     "PUBLICATIONS_JSONLD": publications_jsonld,
+    "ROBOTIC_MATERIALS_DEFINITION": robotic_materials_definition,
+    "ROBOTIC_MATERIALS_PAPERS": robotic_materials_papers,
+    "ROBOTIC_MATERIALS_JSONLD": robotic_materials_jsonld,
 }
 
 
