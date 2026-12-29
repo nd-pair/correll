@@ -1,0 +1,14 @@
+{
+  "note": "Publications OpenAlex does not index, kept by hand. No script writes this file, so entries survive the weekly refresh. An entry is ignored once OpenAlex lists a work with the same title.",
+  "items": [
+    {
+      "id": "https://introduction-to-autonomous-robots.github.io/",
+      "title": "Introduction to Autonomous Robots: Mechanisms, Sensors, Actuators, and Algorithms",
+      "year": 2022,
+      "venue": "MIT Press",
+      "type": "book",
+      "isbn": "9780262047555",
+      "authors": ["Nikolaus Correll", "Bradley Hayes", "Christoffer Heckman", "Alessandro Roncone"]
+    }
+  ]
+}
