@@ -27,7 +27,7 @@
       "papers": [
         {"doi": "10.48550/arxiv.2604.25554", "note": "Uses simulated dodgeball to find out what kind of skin a humanoid needs to avoid collisions."},
         {"doi": "10.48550/arxiv.2610.31891", "note": "Finds that coarse proximity sensors can teach a robot to dodge faster than detailed ones."},
-        {"doi": "10.48550/arxiv.2612.38820", "note": "Shows how a robot\u2019s learned model of itself can stop noticing outside forces, and how to prevent it."}
+        {"doi": "10.48550/arxiv.2612.38820", "note": "Shows how a robot’s learned model of itself can stop noticing outside forces, and how to prevent it."}
       ]
     },
     {

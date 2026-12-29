@@ -126,6 +126,16 @@ heuristic and no teasers are shown.
   rebuilds the pages, commits any changes, and deploys Pages itself (a push made with the default
   `GITHUB_TOKEN` does not trigger `deploy.yml`). Can also be run on demand from the Actions tab.
 
+- **`.github/workflows/topics.yml`** — on the 1st of every second month; asks Claude which of the
+  lab's new papers belong on the Robotic materials, Robotic manipulation and Full-stack humanoids
+  pages (`scripts/update_topics.py`). It adds papers to `data/<topic>.json`, each with a
+  one-sentence note, commits, starts `deploy.yml`, and opens an issue listing what it added. It
+  never changes or removes what is already there, except to follow a preprint to its published DOI.
+  Papers it has considered are recorded in `data/topic_updates.json`, so one you take off a page
+  stays off. It needs `ANTHROPIC_API_KEY` and **fails** without a working one. To test the key and
+  see what Claude would add from the whole publication list, run it from the Actions tab with
+  *preview* ticked: that changes nothing.
+
 In **Settings → Pages**, the source is **GitHub Actions**.
 
 ## Quality bar
