@@ -1,5 +1,5 @@
 {
-  "note": "Publications OpenAlex does not index, kept by hand. No script writes this file, so entries survive the weekly refresh. An entry is ignored once OpenAlex lists a work with the same title.",
+  "note": "Publications OpenAlex does not index, kept by hand. No script writes this file, so entries survive the weekly refresh. An entry is ignored once OpenAlex lists a work with the same title. \"published\" maps the DOI of a preprint to its published version, for the few OpenAlex lists only as preprints.",
   "items": [
     {
       "id": "https://introduction-to-autonomous-robots.github.io/",
@@ -10,5 +10,16 @@
       "isbn": "9780262047555",
       "authors": ["Nikolaus Correll", "Bradley Hayes", "Christoffer Heckman", "Alessandro Roncone"]
     }
-  ]
+  ],
+  "published": {
+    "10.48550/arxiv.1701.06071": {
+      "id": "https://openalex.org/W2580057948",
+      "doi": "https://doi.org/10.1007/978-3-319-94568-2_9",
+      "title": "Improving Grasp Performance Using In-Hand Proximity and Contact Sensing",
+      "year": 2018,
+      "venue": "Robotic Grasping and Manipulation (Springer)",
+      "type": "book-chapter",
+      "authors": ["Radhen Patel", "Rebeca Curtis", "Branden Romero", "Nikolaus Correll"]
+    }
+  }
 }

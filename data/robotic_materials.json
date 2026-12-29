@@ -1,5 +1,6 @@
 {
   "note": "Content for pages/robotic-materials.html, kept by hand. Titles, authors, venues and links come from the publication list by DOI, so only the DOI and a one-sentence note live here.",
+  "name": "Robotic materials",
   "definition": "Robotic materials are composite materials that integrate sensing, actuation, computation and communication so tightly that the material itself can sense its surroundings and change its shape, stiffness or appearance under program control.",
   "same_as": [
     "https://www.wikidata.org/entity/Q25062385",

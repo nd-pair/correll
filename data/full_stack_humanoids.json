@@ -1,0 +1,42 @@
+{
+  "note": "Content for pages/full-stack-humanoids.html, kept by hand. Titles, authors, venues and links come from the publication list by DOI, so only the DOI and a one-sentence note live here.",
+  "name": "Full-stack humanoids",
+  "definition": "Full-stack humanoids are human-shaped robots developed as one system, from the body, power and sensors, through balance and control, to the skills that put the hands to work.",
+  "about": {
+    "name": "Humanoid robot",
+    "sameAs": "https://www.wikidata.org/entity/Q584529"
+  },
+  "groups": [
+    {
+      "title": "Start here",
+      "papers": [
+        {"doi": "10.48550/arxiv.2608.21550", "note": "Our open-source software stack for a full-size humanoid, tested on removing screws from a car battery."},
+        {"doi": "10.48550/arxiv.2603.08961", "note": "Teaches a humanoid to stay standing while something pushes or pulls on its hands."},
+        {"doi": "10.48550/arxiv.2611.15928", "note": "What we learned about safety layers and emergency stops on a robot that falls when it is switched off."}
+      ]
+    },
+    {
+      "title": "Balance and reach",
+      "papers": [
+        {"doi": "10.48550/arxiv.2611.19100", "note": "The robot leans on a table to reach about 50 cm further than it can while standing freely."},
+        {"doi": "10.48550/arxiv.2612.31783", "note": "Tests when swinging the free arm steadies the body, and when it does not."}
+      ]
+    },
+    {
+      "title": "Sensing with the whole body",
+      "papers": [
+        {"doi": "10.48550/arxiv.2604.25554", "note": "Uses simulated dodgeball to find out what kind of skin a humanoid needs to avoid collisions."},
+        {"doi": "10.48550/arxiv.2610.31891", "note": "Finds that coarse proximity sensors can teach a robot to dodge faster than detailed ones."},
+        {"doi": "10.48550/arxiv.2612.38820", "note": "Shows how a robot\u2019s learned model of itself can stop noticing outside forces, and how to prevent it."}
+      ]
+    },
+    {
+      "title": "Hands, skills and hardware",
+      "papers": [
+        {"doi": "10.48550/arxiv.2611.19196", "note": "Turns recordings from smart glasses into training data, without anyone operating the robot."},
+        {"doi": "10.48550/arxiv.2603.08988", "note": "Measures and models a commercial robot hand so that it can be used for research."},
+        {"doi": "10.48550/arxiv.2603.09051", "note": "A two-armed robot on wheels, with its computer and battery on board, for less than $1,300."}
+      ]
+    }
+  ]
+}

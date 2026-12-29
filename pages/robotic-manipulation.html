@@ -1,0 +1,109 @@
+{
+  "title": "Robotic manipulation",
+  "description": "What robotic manipulation is, why it is hard, and how the Correll Laboratory at Notre Dame uses touch, force and learning to give robots better hands, with the main papers."
+}
+---
+  <main id="content" class="site-content">
+    <div class="page-header">
+      <div class="page-title-wrapper">
+        <nav aria-label="Breadcrumbs" class="breadcrumbs"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Robotic manipulation</li></ol></nav>
+        <h1 class="page-title page-title--sm">Robotic manipulation</h1>
+        <p class="page-lede">{{ROBOTIC_MANIPULATION_DEFINITION}}</p>
+      </div>
+    </div>
+
+    <div class="page-primary">
+      <section class="section">
+        <figure class="image image-right"><img src="assets/research/strawberry.webp" alt="A two-finger robot gripper with red fingertips closing gently on a ripe strawberry." width="900" height="600" decoding="async"><figcaption>Picking up a strawberry takes enough force to hold it and not enough to bruise it.</figcaption></figure>
+        <p>People do this without thinking. We pick up a strawberry, tighten a screw or feel for keys
+          in a bag, and our hands adjust as we go. Robots are good at repeating one motion exactly,
+          but they struggle when the object, its position or its weight is not known in advance.</p>
+        <p>Our lab works on the moment of contact: what a robot can sense just before and after it
+          touches something, and how it should use that to choose the right force.</p>
+        <p>For the field as a whole, see Matthew Mason&rsquo;s survey
+          <a href="https://doi.org/10.1146/annurev-control-060117-104848">Toward Robotic
+          Manipulation</a>.</p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">Why it is hard</h2>
+        <ul>
+          <li><b>Small errors become large forces.</b> When a stiff robot is slightly out of place, it
+            pushes hard on whatever is in the way. Controlling position alone is not enough.</li>
+          <li><b>The robot is never quite sure.</b> Cameras and arms both have errors, and they matter
+            most in the last stage of a grasp.</li>
+          <li><b>Every object is different.</b> A grip that suits a hammer will crush a raspberry.</li>
+          <li><b>Everything has to work at once.</b> At the first
+            <a href="https://doi.org/10.1109/tase.2016.2600527">Amazon Picking Challenge</a> in 2015,
+            about half of the 26 teams scored no points, although many had impressive parts.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">How we approach it</h2>
+        <ul>
+          <li><b>Put sensing in the fingers.</b> Our
+            <a href="https://doi.org/10.15607/rss.2016.xii.035">fingertip sensors</a> measure distance
+            until they touch something, and force from then on. The robot can correct its aim before
+            contact and its grip after it.</li>
+          <li><b>Teach force, not just motion.</b> Most robot training data records where the hand
+            went, but not how hard it pressed. When we
+            <a href="https://doi.org/10.48550/arxiv.2410.13124">added force</a>, grasps of delicate
+            objects succeeded 82% of the time, compared with 54% without it.</li>
+          <li><b>Use what language models know.</b> A language model has read that raspberries are soft
+            and hammers are heavy.
+            <a href="https://doi.org/10.48550/arxiv.2403.07832">DeliGrasp</a> turns that knowledge into
+            a grip for objects the robot has never handled.</li>
+          <li><b>Expect failure.</b> A robot that <a href="https://doi.org/10.1109/iros55552.2023.10341863">recognises
+            early</a> that an attempt is going wrong can start again, and often finishes sooner.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">Testing it on real work</h2>
+        <p>Competitions show what works outside the lab. At the
+          <a href="https://doi.org/10.1080/01691864.2019.1705910">World Robot Summit</a> in 2018, robots
+          had to assemble a small belt drive. Only one team finished it completely, and newer
+          algorithms did not lead to better results.</p>
+        <p>We now work on taking apart electric-vehicle batteries, a job still done mostly by hand
+          because every design is different. In
+          <a href="https://doi.org/10.48550/arxiv.2603.18520">204 trials</a> on a full-size battery
+          pack, the robot removed 97% of fasteners when a person had shown it each position. It managed
+          57% when it looked once and went, and 83% when it kept looking as it moved.</p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">Open problems</h2>
+        <ul>
+          <li><b>Fast, touch-driven tasks.</b> Many tasks that involve contact can still be done with
+            little or no touch sensing. Researchers have barely started on the ones that cannot.</li>
+          <li><b>Describing force.</b> There is no agreed way to represent force and touch so that
+            different robots can learn from the same data.</li>
+          <li><b>Moving between hands.</b> A grasp planned for one hand rarely carries over to
+            another.</li>
+          <li><b>Reliability.</b> Succeeding nine times out of ten is good research, but not good
+            enough for a factory or a home.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">How it connects to our other work</h2>
+        <p>Better hands need better skin, which is where <a href="robotic-materials.html">robotic
+          materials</a> come in. Hands also need a body that can carry them to the job and hold them
+          steady, which is the subject of our work on <a href="full-stack-humanoids.html">full-stack
+          humanoids</a>.</p>
+      </section>
+
+{{ROBOTIC_MANIPULATION_PAPERS}}
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">How to cite this work</h2>
+        <p>For force and touch in robot learning, please cite the 2025 survey:</p>
+        <p>Xie, W. and Correll, N. (2025). Towards Forceful Robotic Foundation Models: a Literature
+          Survey. arXiv:2504.11827.
+          <a href="https://doi.org/10.48550/arxiv.2504.11827">doi.org/10.48550/arxiv.2504.11827</a></p>
+        <p class="btn-list"><a class="btn btn--more" href="publications.html">All publications</a></p>
+      </section>
+    </div>
+{{ROBOTIC_MANIPULATION_JSONLD}}
+  </main>

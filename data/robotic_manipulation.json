@@ -1,0 +1,43 @@
+{
+  "note": "Content for pages/robotic-manipulation.html, kept by hand. Titles, authors, venues and links come from the publication list by DOI, so only the DOI and a one-sentence note live here.",
+  "name": "Robotic manipulation",
+  "definition": "Robotic manipulation is how a robot changes the world by touching it: grasping, moving, assembling and taking apart objects with its hands.",
+  "related": [
+    "10.1146/annurev-control-060117-104848"
+  ],
+  "groups": [
+    {
+      "title": "Start here",
+      "papers": [
+        {"doi": "10.48550/arxiv.2504.11827", "note": "Reviews when robots need to sense and control force, and how learning methods can include it."},
+        {"doi": "10.48550/arxiv.2403.07832", "note": "Asks a language model how heavy, slippery and soft an object is, then turns the answer into a gentle grasp."},
+        {"doi": "10.1109/tase.2016.2600527", "note": "What 26 teams learned from trying to pick everyday items off a warehouse shelf."},
+        {"doi": "10.48550/arxiv.2402.06018", "note": "An open-source hand with a camera in the palm and controlled grip force, tested on assembly and stacking."}
+      ]
+    },
+    {
+      "title": "Sensing at the fingertips",
+      "papers": [
+        {"doi": "10.15607/rss.2016.xii.035", "note": "A low-cost sensor in clear rubber that measures distance before contact and force after it."},
+        {"doi": "10.1007/s10514-018-9751-4", "note": "The journal version, with the sensor built into two different robot hands."},
+        {"doi": "10.1007/978-3-319-94568-2_9", "note": "Uses fingertip sensing to correct errors in the last moments of a grasp, at a 2016 competition."},
+        {"doi": "10.1109/iros.2015.7353689", "note": "A soft finger that feels its own bend and what it touches, and can tell whether a grasp worked."}
+      ]
+    },
+    {
+      "title": "Learning and reasoning about force",
+      "papers": [
+        {"doi": "10.48550/arxiv.2410.13124", "note": "Adding force to the training data makes learned grasps of delicate objects more reliable."},
+        {"doi": "10.48550/arxiv.2505.09731", "note": "Asks a vision-language model for forces instead of paths, with no robot training data."}
+      ]
+    },
+    {
+      "title": "Assembly and disassembly",
+      "papers": [
+        {"doi": "10.1080/01691864.2019.1705910", "note": "What worked, and what did not, when robots had to assemble a machine at the World Robot Summit."},
+        {"doi": "10.1109/iros55552.2023.10341863", "note": "Works out when a robot should abandon an attempt and start again, rather than wait for it to fail."},
+        {"doi": "10.48550/arxiv.2603.18520", "note": "A robot cell that finds and removes the fasteners on a full-size electric-vehicle battery pack."}
+      ]
+    }
+  ]
+}
