@@ -1,0 +1,104 @@
+{
+  "title": "Full-stack humanoids",
+  "description": "What full-stack humanoids are and why the Correll Laboratory at Notre Dame studies body, balance, sensing, skills and safety together, with the main papers."
+}
+---
+  <main id="content" class="site-content">
+    <div class="page-header">
+      <div class="page-title-wrapper">
+        <nav aria-label="Breadcrumbs" class="breadcrumbs"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Full-stack humanoids</li></ol></nav>
+        <h1 class="page-title page-title--sm">Full-stack humanoids</h1>
+        <p class="page-lede">{{FULL_STACK_HUMANOIDS_DEFINITION}}</p>
+      </div>
+    </div>
+
+    <div class="page-primary">
+      <section class="section">
+        <figure class="image image-right"><img src="assets/pubs/humanoid-battery-bench.webp" alt="A full-size black humanoid robot standing at a workbench that holds an electric-vehicle battery pack, with an industrial robot arm on the far side." width="626" height="640" decoding="async"><figcaption>A Unitree H1-2 humanoid at a car battery pack in the lab.</figcaption></figure>
+        <p>&ldquo;Full-stack&rdquo; is borrowed from software, where it means working on every layer of
+          a system rather than on one. We use it because the layers of a humanoid cannot be
+          separated: what the hands do affects the legs, and what the legs do affects the hands.</p>
+        <p>Humanoids are worth the trouble because so many workplaces are built around people. Our main
+          test is taking apart electric-vehicle batteries. A pack can weigh about 450&nbsp;kg, carry up
+          to 800&nbsp;volts and catch fire, and recycling plants are designed for human workers. A
+          robot of human size and shape could work there without rebuilding the plant.</p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">The layers of the stack</h2>
+        <ul>
+          <li><b>Body and power.</b> Stiffness, motors, batteries and on-board computing set the limits
+            for everything above them.</li>
+          <li><b>Skin and sensing.</b> Cameras cannot see behind an arm. Sensors spread over the body
+            tell the robot what is close and what is touching it.</li>
+          <li><b>Balance and control.</b> The robot has to stay upright while it walks, reaches and
+            carries.</li>
+          <li><b>Skills.</b> Finding an object, grasping it and remembering where things are.</li>
+          <li><b>Safety.</b> A separate layer checks every command before it reaches the motors.</li>
+        </ul>
+        <p><a href="https://doi.org/10.48550/arxiv.2608.21550">GOLEM</a>, our open-source software for
+          the H1-2, makes most of these layers separate modules. We can swap one and measure what
+          changes, on the real robot or in simulation.</p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">Why the layers have to be studied together</h2>
+        <ul>
+          <li><b>Walking makes grasping harder.</b> Picking loosened screws from a real battery pack
+            worked 97% of the time when a hoist held the robot up. That fell to 87% when it stood
+            on its own, and to 37% with the errors in position that walking to the pack brings.</li>
+          <li><b>Pulling with the hands can tip the robot over.</b> A controller that takes the
+            <a href="https://doi.org/10.48550/arxiv.2603.08961">force on the hands</a> into account
+            keeps its balance under loads that defeat one that does not.</li>
+          <li><b>Stopping is not always safe.</b> Cutting the power to an industrial arm makes it stop.
+            Cutting the power to a 70&nbsp;kg humanoid <a href="https://doi.org/10.48550/arxiv.2611.15928">makes it
+            fall</a>.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">How this differs from other approaches</h2>
+        <ul>
+          <li><b>End-to-end learning</b> trains one model to turn camera images directly into motion. It
+            is powerful, but when something fails it is hard to tell which part was at fault. We use
+            learned parts inside a system whose layers can be tested one at a time.</li>
+          <li><b>Fixed automation</b> builds the workplace around the robot. It is the better choice when
+            the job never changes. Our <a href="https://doi.org/10.48550/arxiv.2603.18520">RAPID</a>
+            battery cell works this way, and the humanoid works alongside it.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">Open problems</h2>
+        <ul>
+          <li><b>Reliability.</b> When our robot leans on a table to reach further, it completes the
+            whole movement 81% of the time. That is not yet enough to work unsupervised.</li>
+          <li><b>Trusting simulation.</b> For precise tasks that involve contact, success in simulation
+            did not predict success on the real robot.</li>
+          <li><b>Falling safely.</b> A humanoid needs a way to stop that does not endanger the people
+            next to it.</li>
+          <li><b>Deciding how much force to allow.</b> A limit on force cannot tell whether using it is
+            appropriate. Someone has to be responsible for that decision.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">Where our work comes from</h2>
+        <p>Two older lines of research in the lab meet here. <a href="robotic-manipulation.html">Robotic
+          manipulation</a> gives the humanoid its hands, and <a href="robotic-materials.html">robotic
+          materials</a> give it a skin that senses.</p>
+      </section>
+
+{{FULL_STACK_HUMANOIDS_PAPERS}}
+
+      <section class="section">
+        <h2 class="section-title section-title--sm">How to cite this work</h2>
+        <p>For the system as a whole, please cite the GOLEM paper:</p>
+        <p>Conway, M., Xie, W., Devaraj, A., et al. (2026). GOLEM: Modular Humanoid Autonomy Towards
+          Electric Vehicle Battery Disassembly. arXiv:2608.21550.
+          <a href="https://doi.org/10.48550/arxiv.2608.21550">doi.org/10.48550/arxiv.2608.21550</a></p>
+        <p class="btn-list"><a class="btn btn--more" href="publications.html">All publications</a></p>
+      </section>
+    </div>
+{{FULL_STACK_HUMANOIDS_JSONLD}}
+  </main>

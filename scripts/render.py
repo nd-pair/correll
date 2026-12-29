@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+from functools import partial
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -84,9 +85,20 @@ def _publications():
     OpenAlex lists the same title.
     """
     pubs = load("publications.json") or {}
+    manual = load("publications_manual.json") or {}
     years = [dict(g, items=list(g.get("items", []))) for g in pubs.get("years", [])]
+    # A preprint OpenAlex has not linked to its published version: take it out of its
+    # year and add it back below as the published work. Keyed by the preprint's DOI, so
+    # it does nothing once OpenAlex lists the published one.
+    added = []
+    for g in years:
+        for w in list(g["items"]):
+            fix = manual.get("published", {}).get(_doi(w))
+            if fix:
+                g["items"].remove(w)
+                added.append({**{k: v for k, v in w.items() if k != "date"}, **fix})
     known = {norm(w.get("title")) for g in years for w in g["items"]}
-    for w in (load("publications_manual.json") or {}).get("items", []):
+    for w in added + manual.get("items", []):
         if norm(w["title"]) in known:
             continue
         group = next((g for g in years if g.get("year") == w["year"]), None)
@@ -565,16 +577,22 @@ def publications_jsonld():
 
 
 # --------------------------------------------------------------------------- #
-# robotic materials
+# topic pages: one page per research area
 # --------------------------------------------------------------------------- #
+
+# Each slug is pages/<slug>.html plus data/<slug_with_underscores>.json, and gives
+# that page the tokens <SLUG>_DEFINITION, <SLUG>_PAPERS and <SLUG>_JSONLD.
+TOPICS = ("robotic-materials", "robotic-manipulation", "full-stack-humanoids")
+
 
 def _doi(w):
     return (w.get("doi") or "").split("doi.org/", 1)[-1].lower()
 
 
-def _robotic_materials():
-    """data/robotic_materials.json with each DOI resolved to its publication."""
-    data = load("robotic_materials.json") or {}
+def _topic(slug):
+    """The topic's data file with each DOI resolved to its publication."""
+    name = slug.replace("-", "_") + ".json"
+    data = load(name) or {}
     works = {_doi(w): w for g in _publications()["years"] for w in g["items"] if w.get("doi")}
     groups = []
     for g in data.get("groups", []):
@@ -585,20 +603,20 @@ def _robotic_materials():
                 found.append((w, p["note"]))
             else:
                 # Say so rather than fail: a refresh must not break on one lost record.
-                print("robotic_materials.json: %s is not in the publication list" % p["doi"],
+                print("%s: %s is not in the publication list" % (name, p["doi"]),
                       file=sys.stderr)
         groups.append((g["title"], found))
     return data, groups
 
 
-def robotic_materials_definition():
-    return esc((load("robotic_materials.json") or {}).get("definition", ""))
+def topic_definition(slug):
+    return esc(_topic(slug)[0].get("definition", ""))
 
 
-def robotic_materials_papers():
+def topic_papers(slug):
     images, first_pages = _pub_images(), _first_pages()
     out = []
-    for title, papers in _robotic_materials()[1]:
+    for title, papers in _topic(slug)[1]:
         cards = "\n".join(_pub_card(w, images, {norm(w["title"]): note}, first_pages)
                           for w, note in papers)
         out.append(
@@ -609,27 +627,32 @@ def robotic_materials_papers():
     return "\n".join(out)
 
 
-def robotic_materials_jsonld():
-    """The page as schema.org: a DefinedTerm tied to its Wikidata item, the paper
-    that defined it, and the works the page lists."""
-    data, groups = _robotic_materials()
+def topic_jsonld(slug):
+    """The page as schema.org: a DefinedTerm and the works the page lists. Where the
+    data file has them, the term is tied to its Wikidata item (same_as), the paper
+    that defined it (defined_in) and the wider subject it belongs to (about)."""
+    data, groups = _topic(slug)
     if not data:
         return ""
     with open(os.path.join(ROOT, "site.json"), encoding="utf-8") as fh:
-        url = json.load(fh)["base"] + "robotic-materials.html"
+        url = json.load(fh)["base"] + slug + ".html"
     nodes = {n.get("@type"): n for n in (load("identity.json") or {}).get("@graph", [])}
     ref = lambda t: {"@id": nodes[t]["@id"]}
     person_id = nodes["Person"]["@id"]
     papers = [_pub_node(w, person_id) for _, found in groups for w, _ in found]
-    defined_in = "https://doi.org/" + data["defined_in"]
-    page = {"@type": "WebPage", "@id": url, "url": url, "name": "Robotic materials",
+    page = {"@type": "WebPage", "@id": url, "url": url, "name": data["name"],
             "isPartOf": ref("WebSite"), "author": ref("ResearchOrganization"),
             "publisher": ref("ResearchOrganization"), "mainEntity": {"@id": url + "#term"},
             "citation": [{"@id": n["@id"]} for n in papers]
             + [{"@id": "https://doi.org/" + d} for d in data.get("related", [])]}
-    term = {"@type": "DefinedTerm", "@id": url + "#term", "name": "Robotic materials",
-            "description": data["definition"], "url": url, "sameAs": data["same_as"],
-            "subjectOf": {"@id": defined_in}}
+    if data.get("about"):
+        page["about"] = dict({"@type": "Thing"}, **data["about"])
+    term = {"@type": "DefinedTerm", "@id": url + "#term", "name": data["name"],
+            "description": data["definition"], "url": url}
+    if data.get("same_as"):
+        term["sameAs"] = data["same_as"]
+    if data.get("defined_in"):
+        term["subjectOf"] = {"@id": "https://doi.org/" + data["defined_in"]}
     person = {k: nodes["Person"][k] for k in ("@type", "@id", "name", "url", "sameAs")
               if k in nodes["Person"]}
     return _jsonld({"@context": "https://schema.org", "@graph": [page, term, person] + papers})
@@ -649,10 +672,11 @@ TOKENS = {
     "ART_WORKS": art_works,
     "IDENTITY_JSONLD": identity_jsonld,
     "PUBLICATIONS_JSONLD": publications_jsonld,
-    "ROBOTIC_MATERIALS_DEFINITION": robotic_materials_definition,
-    "ROBOTIC_MATERIALS_PAPERS": robotic_materials_papers,
-    "ROBOTIC_MATERIALS_JSONLD": robotic_materials_jsonld,
 }
+for _slug in TOPICS:
+    for _part, _fn in (("DEFINITION", topic_definition), ("PAPERS", topic_papers),
+                       ("JSONLD", topic_jsonld)):
+        TOKENS["%s_%s" % (_slug.replace("-", "_").upper(), _part)] = partial(_fn, _slug)
 
 
 def expand(text):

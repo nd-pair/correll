@@ -7,7 +7,21 @@
     "robotic materials": "assets/pubs/robotic-materials-workshop-2018.webp",
     "texture recognition and localization in amorphous robotic skin": "assets/pubs/robotic-skin-texture.webp",
     "distributed camouflage for swarm robotics and smart materials": "assets/pubs/swarm-camouflage-droplets.webp",
-    "toward smart composites small scale untethered prediction and control for soft sensor actuator systems": "assets/pubs/smart-composite-platform.webp"
+    "toward smart composites small scale untethered prediction and control for soft sensor actuator systems": "assets/pubs/smart-composite-platform.webp",
+    "golem modular humanoid autonomy towards electric vehicle battery disassembly": "assets/pubs/humanoid-battery-bench.webp",
+    "runtime safety and emergency stops on a full size humanoid deployment lessons and a case for graduated force authority": "assets/pubs/humanoid-battery-closeup.webp",
+    "fame force adaptive rl for expanding the manipulation envelope of a full scale humanoid": "assets/pubs/humanoid-hand-loads.webp",
+    "leaning over to reach far away objects": "assets/pubs/humanoid-leaning-reach.webp",
+    "when does a spare arm steady the torso reach dependent counterbalancing on a full size humanoid with learned locomotion policies": "assets/pubs/humanoid-counter-arm.webp",
+    "fine tuning world models without losing their sense of external forces": "assets/pubs/humanoid-hand-tug.webp",
+    "ego2sim2humanoid agentic real to sim for learning loco manipulation vlas without robot demonstrations": "assets/pubs/humanoid-hat-lab.webp",
+    "deligrasp inferring object properties with llms for adaptive grasp policies": "assets/pubs/gripper-deligrasp.webp",
+    "integrated proximity contact and force sensing using elastomer embedded commodity proximity sensors": "assets/pubs/fingertip-sensors-kinova.webp",
+    "improving grasp performance using in hand proximity and contact sensing": "assets/pubs/robot-hand-hammer.webp",
+    "unfettered forceful skill acquisition with physical reasoning and coordinate frame labeling": "assets/pubs/arm-force-reasoning.webp",
+    "robots assembling machines learning from the world robot summit 2018 assembly challenge": "assets/pubs/world-robot-summit-kitting.webp",
+    "just add force for contact rich robot policies": "assets/pubs/blackberry-with-without-force.webp",
+    "a soft pneumatic actuator that can sense grasp and touch": "assets/pubs/soft-pneumatic-actuator.webp"
   },
   "alt": {
     "materials that make robots smart": "A long green beam clamped to a table, with small lights glowing inside it: a beam that can change its own shape",
@@ -16,6 +30,20 @@
     "texture recognition and localization in amorphous robotic skin": "Red Baxter robot behind a panel of translucent rubber skin, with red lights marking the sensor nodes inside it",
     "a robotic skin for collision avoidance and affective touch recognition": "Clear flexible skin wrapped around a red robot arm, with rows of small sensors on copper-coloured circuit strips",
     "distributed camouflage for swarm robotics and smart materials": "Grid of small round robots lit red or white, forming vertical stripes that match the pattern projected on them",
-    "toward smart composites small scale untethered prediction and control for soft sensor actuator systems": "Labelled photo of a tendon-driven platform: a black 3D-printed soft mesh with motors, motion-capture markers and a small microcontroller"
+    "toward smart composites small scale untethered prediction and control for soft sensor actuator systems": "Labelled photo of a tendon-driven platform: a black 3D-printed soft mesh with motors, motion-capture markers and a small microcontroller",
+    "golem modular humanoid autonomy towards electric vehicle battery disassembly": "Full-size black humanoid robot at a workbench holding an electric-vehicle battery pack, with an industrial robot arm on the far side",
+    "runtime safety and emergency stops on a full size humanoid deployment lessons and a case for graduated force authority": "Head and upper body of a black humanoid robot leaning over a battery pack",
+    "fame force adaptive rl for expanding the manipulation envelope of a full scale humanoid": "Three photos of a standing humanoid robot keeping its balance while a load is hung from one hand, then the other",
+    "leaning over to reach far away objects": "Humanoid robot bracing one arm on a table and stretching the other toward a small yellow block",
+    "when does a spare arm steady the torso reach dependent counterbalancing on a full size humanoid with learned locomotion policies": "Humanoid robot with one arm raised, tinted purple, and the other, tinted blue, held out as a counterweight",
+    "fine tuning world models without losing their sense of external forces": "Simulated humanoid robot with an arm held out, overlaid on a paler copy of itself in a different pose",
+    "ego2sim2humanoid agentic real to sim for learning loco manipulation vlas without robot demonstrations": "Humanoid robot in a green coat lifting a dark hat towards its head in a laboratory",
+    "deligrasp inferring object properties with llms for adaptive grasp policies": "Two-finger robot gripper holding a folded yellow taco shell without breaking it",
+    "integrated proximity contact and force sensing using elastomer embedded commodity proximity sensors": "Three-fingered robot hand with orange fingers, each with a small sensor under clear rubber",
+    "improving grasp performance using in hand proximity and contact sensing": "Robot hand with orange fingertips using a hammer on a nail in a white foam block",
+    "unfettered forceful skill acquisition with physical reasoning and coordinate frame labeling": "Robot arm reaching into a workspace, with coloured arrows showing the directions in which it can push",
+    "robots assembling machines learning from the world robot summit 2018 assembly challenge": "Robot arm picking small parts out of yellow and blue bins at the World Robot Summit",
+    "just add force for contact rich robot policies": "Two close-ups of a gripper on a blackberry: whole in the grasp learned with force, squashed in the one learned without",
+    "a soft pneumatic actuator that can sense grasp and touch": "Overlaid photos of a soft, ribbed finger that curls further as the air pressure inside it rises from 1 to 7 PSI"
   }
 }
